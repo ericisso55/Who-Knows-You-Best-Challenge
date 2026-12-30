@@ -1015,7 +1015,7 @@
 
         <div id="challengerPromptBar" class="mode-banner hidden"></div>
         <div id="hostTipBar" class="host-tip-banner hidden">
-          Tip: Tap <strong>Edit ✎</strong> on any option to type your exact favorite while keeping the other 3 as decoys!
+          Tip: Tap <strong>Edit ✎</strong> on any option to type your exact favorite while keeping the other 2 as decoys!
         </div>
 
         <div class="question-box">
@@ -1311,9 +1311,9 @@
     const STORAGE = {
       UNLOCKED: 'wkyb_unlocked',
       HOST_NAME: 'wkyb_host_name',
-      HOST_ANSWERS: 'wkyb_host_answers_v2',
-      CUSTOM_OPTS: 'wkyb_custom_opts_v2',
-      LEADERBOARD: 'wkyb_leaderboard_v2',
+      HOST_ANSWERS: 'wkyb_host_answers_v3',
+      CUSTOM_OPTS: 'wkyb_custom_opts_v3',
+      LEADERBOARD: 'wkyb_leaderboard_v3',
       MANUAL: 'wkyb_manual_v2',
       RESET_NOTES: 'wkyb_reset_notes',
       HABITS: 'wkyb_habits'
@@ -1329,115 +1329,115 @@
     };
 
     /* ============================================================
-       20 CONCRETE EVERYDAY-LIFE QUESTIONS (4 CATEGORIES x 5)
+       20 CONCRETE EVERYDAY-LIFE QUESTIONS (4 CATEGORIES x 5 · 3 OPTIONS EACH)
        ============================================================ */
     const QUESTIONS = [
       // Category 1: Food & Drinks (Q1–Q5)
       {
         cat: 'F',
         text: 'What is my go-to coffee or café drink order?',
-        options: ['Iced Latte / Oat Milk Latte', 'Black Coffee / Americano', 'Matcha / Milk Tea / Boba', 'Hot Chocolate / Fruit Smoothie']
+        options: ['Iced Latte / Oat Milk Latte', 'Black Coffee / Americano', 'Matcha / Milk Tea / Boba']
       },
       {
         cat: 'F',
         text: 'It is 11:30 PM and I am craving a midnight snack. What am I reaching for?',
-        options: ['Instant noodles or leftover takeout', 'Salty chips, popcorn, or fries', 'Ice cream, cookies, or chocolate', 'Fruit, yogurt, or I just go to sleep']
+        options: ['Instant noodles or leftover takeout', 'Salty chips, popcorn, or fries', 'Ice cream, cookies, or chocolate']
       },
       {
         cat: 'F',
         text: 'Which food will I almost always pick out or refuse to eat?',
-        options: ['Cilantro, raw onions, or strong herbs', 'Mushrooms, olives, or pickles', 'Seafood or anything super spicy', 'Super sweet desserts or heavy cream']
+        options: ['Cilantro, raw onions, or strong herbs', 'Mushrooms, olives, or pickles', 'Seafood or anything super spicy']
       },
       {
         cat: 'F',
         text: 'When ordering takeout, what is my classic style?',
-        options: ['Order the exact same comfort meal every single time', 'Scroll for 30 minutes and still ask "What do you want?"', 'Try the newest, most interesting spot on the app', 'Order way too much so I have leftovers for tomorrow']
+        options: ['Order the exact same comfort meal every time', 'Scroll for 30 minutes and ask "What do you want?"', 'Try the newest, most interesting spot on the app']
       },
       {
         cat: 'F',
-        text: 'Sweet tooth or savory fan — which side am I really on?',
-        options: ['100% Savory (fries & noodles over cake any day)', '100% Sweet (always saving room for dessert)', 'Sweet + Salty combo (give me both!)', 'Spicy & sour flavors beat everything']
+        text: 'Sweet, savory, or spicy — which flavor side am I really on?',
+        options: ['100% Savory (fries & noodles over cake)', '100% Sweet (always saving room for dessert)', 'Spicy & bold flavors beat everything']
       },
 
       // Category 2: Movies, Music & Fun (Q6–Q10)
       {
         cat: 'M',
-        text: 'If I get total control of the TV remote, what movie genre am I picking?',
-        options: ['Feel-good comedy or comfort rom-com', 'Mind-bending thriller, mystery, or true crime', 'Sci-fi, fantasy, or big-screen action', 'Documentary, anime, or indie drama']
+        text: 'If I get total control of the TV remote, what movie vibe am I picking?',
+        options: ['Feel-good comedy or comfort rom-com', 'Mind-bending thriller, mystery, or true crime', 'Sci-fi, fantasy, or big-screen action']
       },
       {
         cat: 'M',
-        text: 'What music vibe is most likely playing in my headphones right now?',
-        options: ['Pop hits & upbeat throwbacks', 'Chill lo-fi, acoustic, or indie', 'Hip-hop, R&B, or workout bangers', 'Podcasts or audiobooks instead of music']
+        text: 'What is most likely playing in my headphones while commuting?',
+        options: ['Pop hits & upbeat throwbacks', 'Chill lo-fi, acoustic, or indie', 'Podcasts or audiobooks instead of music']
       },
       {
         cat: 'M',
-        text: 'What does my ideal lazy weekend look like?',
-        options: ['Pajamas, couch, snacks, and zero plans', 'Coffee run + slow walk or bookstore browsing', 'Brunch and hanging out with close friends', 'Mini road trip or getting outdoors']
+        text: 'What does my ideal lazy weekend afternoon look like?',
+        options: ['Pajamas, couch, snacks, and zero plans', 'Coffee run + slow walk or bookstore browsing', 'Brunch and hanging out with close friends']
       },
       {
         cat: 'M',
         text: 'If someone gifted me an all-expenses-paid dream trip, where am I heading?',
-        options: ['A food-lover’s city tour (Tokyo, Italy, NYC)', 'A quiet beach resort with zero schedule', 'Cozy mountain cabin or scenic national parks', 'Front-row tickets to a bucket-list concert or festival']
+        options: ['A food-lover’s city tour (Tokyo, Italy, NYC)', 'A quiet beach resort with zero schedule', 'Cozy mountain cabin or scenic national parks']
       },
       {
         cat: 'M',
         text: 'When I am scrolling on my phone at night, what am I actually watching?',
-        options: ['Cooking, street food, or restaurant reviews', 'Cute animals, comedy skits, or memes', 'Travel vlogs, home makeovers, or shopping finds', 'Deep-dive essays, tech, or sports highlights']
+        options: ['Cooking, street food, or restaurant reviews', 'Cute animals, comedy skits, or memes', 'Travel vlogs, home makeovers, or shopping finds']
       },
 
       // Category 3: Daily Habits & Quirks (Q11–Q15)
       {
         cat: 'H',
         text: 'At what phone battery percentage do I start panicking?',
-        options: ['Under 50% — I need a charger immediately', 'Around 20% — when the Low Power alert pops up', 'Under 5% — I live dangerously on the edge', 'Never — I always carry a power bank']
+        options: ['Under 50% — I need a charger immediately', 'Around 20% — when Low Power Mode pops up', 'Under 5% — I live dangerously on the edge']
       },
       {
         cat: 'H',
         text: 'What is my honest morning alarm habit?',
-        options: ['Up on the very first alarm (no snooze!)', 'Hit snooze 2–3 times like clockwork', 'Set 7 alarms spaced 5 minutes apart', 'Wake up naturally before the alarm even rings']
+        options: ['Up on the very first alarm (no snooze!)', 'Hit snooze 2–3 times like clockwork', 'Set 7 alarms spaced 5 minutes apart']
       },
       {
         cat: 'H',
         text: 'Besides my phone and keys, what is one thing I never leave home without?',
-        options: ['Headphones / AirPods', 'Water bottle or lip balm', 'Sunglasses or a light jacket', 'Tissues, hand sanitizer, or a mini snack']
+        options: ['Headphones / AirPods', 'Water bottle or lip balm', 'Sunglasses or a light jacket']
       },
       {
         cat: 'H',
         text: 'What is my biggest everyday pet peeve?',
-        options: ['People chewing loudly or watching videos without headphones', 'Being late or having plans changed at the last minute', 'Leaving wet towels, clutter, or dishes in the sink', 'Getting interrupted mid-sentence']
+        options: ['Loud chewing or videos without headphones', 'Being late or last-minute plan changes', 'Clutter, wet towels, or dishes left in the sink']
       },
       {
         cat: 'H',
         text: 'When I come home completely exhausted, what is the very first thing I do?',
-        options: ['Change into comfy clothes and collapse on the bed/couch', 'Take a long hot shower to wash the day off', 'Go completely quiet and scroll my phone for 30 minutes', 'Grab a snack or vent about my day out loud']
+        options: ['Change into comfy clothes and collapse', 'Take a long hot shower to wash the day off', 'Go quiet and scroll my phone for 30 minutes']
       },
 
       // Category 4: Secret Wishes & Real Me (Q16–Q20)
       {
         cat: 'W',
-        text: 'If I won a $10 million lottery tomorrow, what is the very first thing I’d do?',
-        options: ['Pay off family debts and buy a dream home', 'Book a first-class round-the-world trip immediately', 'Quit my job quietly and invest most of it', 'Open a cozy café, bookstore, or passion project']
-      },
-      {
-        cat: 'W',
-        text: 'What is my secret "free-life" fantasy?',
-        options: ['Living in a quiet coastal town with slow mornings', 'Having a sleek city apartment with total independence', 'Working 3 days a week from anywhere in the world', 'Owning a big house with a yard full of pets']
+        text: 'If I won a surprise $10 million windfall tomorrow, what is my first move?',
+        options: ['Pay off family debts and buy a dream home', 'Book a first-class round-the-world trip', 'Quit quietly and invest most of it']
       },
       {
         cat: 'W',
         text: 'When I am really stressed, what do I actually want my family to do?',
-        options: ['Just listen and say "That sounds rough" — no lectures', 'Give me quiet solo space until I’m ready to talk', 'Bring me my favorite food or help with a small chore', 'Help me brainstorm a calm, practical plan']
+        options: ['Just listen and validate — no lectures', 'Give me quiet solo space until I’m ready', 'Bring my favorite food or help with a chore']
       },
       {
         cat: 'W',
         text: 'Which skill do I secretly wish I could master?',
-        options: ['Cooking or baking like a pro chef', 'Speaking another language fluently', 'Playing a musical instrument or photography', 'Public speaking, investing, or building my own business']
+        options: ['Cooking or baking like a pro chef', 'Speaking another language fluently', 'Playing a musical instrument or photography']
       },
       {
         cat: 'W',
-        text: 'Which kind of childhood memory do I still cherish most?',
-        options: ['Family road trips, vacations, or holiday traditions', 'Simple everyday meals or late-night talks at home', 'Playing outside, sports, or silly games with friends', 'A special gift, pet, or milestone moment']
+        text: 'What is my secret "free-life" fantasy?',
+        options: ['Living in a quiet coastal town with slow mornings', 'Working 3 days a week from anywhere in the world', 'Owning a big house with a yard full of pets']
+      },
+      {
+        cat: 'W',
+        text: 'What makes me feel most loved and truly understood?',
+        options: ['Remembering small details I mentioned in passing', 'Uninterrupted quality time with zero phones', 'Supporting my choices without trying to "fix" them']
       }
     ];
 
@@ -1634,7 +1634,7 @@
         for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
         const jsonStr = new TextDecoder().decode(bytes);
         const obj = JSON.parse(jsonStr);
-        if (!obj || typeof obj.a !== 'string' || obj.a.length !== QUESTIONS.length || !/^[0-3]+$/.test(obj.a)) {
+        if (!obj || typeof obj.a !== 'string' || obj.a.length !== QUESTIONS.length || !/^[0-2]+$/.test(obj.a)) {
           return null;
         }
         return {
@@ -1787,7 +1787,7 @@
 
       const container = document.getElementById('optionsContainer');
       container.innerHTML = '';
-      const tags = ['A', 'B', 'C', 'D'];
+      const tags = ['A', 'B', 'C'];
 
       q.options.forEach((_, idx) => {
         const optText = getOptText(currentQ, idx);
@@ -1985,16 +1985,16 @@
       if (leaderboard.length > 15) leaderboard = leaderboard.slice(-15);
       try { localStorage.setItem(STORAGE.LEADERBOARD, JSON.stringify(leaderboard)); } catch (e) {}
 
-      // Fun Rank Badge
+      // Fun Rank Badge (calibrated for 3-option ~33% random guess baseline)
       let rankTitle = 'Certified Mind Reader 🏆';
       let rankDesc = `${challengerName} (${challengerRel}) nailed ${totalMatches} out of 20! You practically live inside ${hostName}’s head.`;
 
-      if (score < 40) {
-        rankTitle = 'Running on Old Intel 😅';
-        rankDesc = `${challengerName} (${challengerRel}) got ${totalMatches} out of 20. Time for a coffee catch-up—check out the Top 3 funniest misses below!`;
-      } else if (score < 65) {
-        rankTitle = 'Warm Heart, Funny Blind Spots';
-        rankDesc = `${challengerName} (${challengerRel}) got ${totalMatches} out of 20. You know the big picture, but a few everyday habits caught you off guard!`;
+      if (score <= 35) {
+        rankTitle = 'Pure Coin-Flip Territory 😅';
+        rankDesc = `${challengerName} (${challengerRel}) got ${totalMatches} out of 20 (right around the ~33% pure-guessing baseline). Time for a coffee catch-up—check out the Top 3 misses below!`;
+      } else if (score <= 65) {
+        rankTitle = 'You Know the Old Me, Not the Current Me';
+        rankDesc = `${challengerName} (${challengerRel}) got ${totalMatches} out of 20. You know the big picture, but ${hostName}’s everyday habits and preferences have updated!`;
       } else if (score < 85) {
         rankTitle = 'Official Inner Circle VIP';
         rankDesc = `${challengerName} (${challengerRel}) got ${totalMatches} out of 20! Solid intuition—just a handful of surprises left to learn.`;
@@ -2129,7 +2129,7 @@
       }
     }
 
-    // MODULE 1: Personal User Manual Builder (Auto-filled from Q1, Q8, Q14, Q18)
+    // MODULE 1: Personal User Manual Builder (Auto-filled from Q1, Q8, Q14, Q17)
     function buildDefaultManual() {
       const done = isHostComplete();
       const drink = done
@@ -2140,9 +2140,9 @@
         : 'Quiet time at home with zero obligations, or a low-key coffee run.';
       const peeve = done
         ? `Biggest everyday pet peeve: ${getOptText(13, hostAnswers[13])}.`
-        : 'Last-minute schedule changes or getting interrupted mid-sentence.';
+        : 'Last-minute schedule changes or loud chewing.';
       const stress = done
-        ? `What actually helps when I’m stressed: ${getOptText(17, hostAnswers[17])}.`
+        ? `What actually helps when I’m stressed: ${getOptText(16, hostAnswers[16])}.`
         : 'Listening for 5 minutes without lectures, or dropping off comfort food.';
       return { drink, recharge, peeve, stress };
     }
