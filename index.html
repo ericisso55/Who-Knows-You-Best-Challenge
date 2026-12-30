@@ -6,7 +6,7 @@
   <title>Who Knows You Best? The Family &amp; Inner Circle Challenge + Connection Kit</title>
   <style>
     /* ============================================================
-       THEME A — RETRO-POP EDITORIAL ZINE CARD STYLE
+       THEME A — RETRO-POP EDITORIAL CARD STYLE
        ============================================================ */
     :root {
       --bg-cream: #FBF8F1;
@@ -99,7 +99,7 @@
       align-items: center;
       justify-content: center;
       font-weight: 900;
-      font-size: 0.9rem;
+      font-size: 0.95rem;
       flex-shrink: 0;
     }
 
@@ -172,21 +172,21 @@
     }
 
     .hero-title {
-      font-size: clamp(1.85rem, 5vw, 2.65rem);
+      font-size: clamp(1.85rem, 5vw, 2.6rem);
       font-weight: 900;
       line-height: 1.1;
       margin: 14px 0 12px;
     }
 
     .section-title {
-      font-size: clamp(1.4rem, 3.6vw, 1.85rem);
+      font-size: clamp(1.35rem, 3.6vw, 1.8rem);
       font-weight: 900;
       line-height: 1.18;
     }
 
     .subcopy {
       color: var(--ink-muted);
-      font-size: 0.97rem;
+      font-size: 0.96rem;
       margin: 0 0 20px;
     }
 
@@ -277,7 +277,7 @@
     }
 
     .textarea-input {
-      min-height: 76px;
+      min-height: 74px;
       resize: vertical;
       font-weight: 500;
       line-height: 1.5;
@@ -364,7 +364,7 @@
     }
 
     /* ============================================================
-       QUIZ SCREEN (20 HYBRID QUESTIONS)
+       QUIZ SCREEN WITH INLINE EDITABLE OPTIONS
        ============================================================ */
     .quiz-meta {
       display: flex;
@@ -382,7 +382,7 @@
       border: var(--border-thin);
       border-radius: 999px;
       overflow: hidden;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .progress-fill {
@@ -392,14 +392,25 @@
       transition: width 0.25s ease;
     }
 
-    .challenger-prompt-bar {
+    .mode-banner {
       background-color: var(--terracotta-soft);
       border: var(--border-thin);
       border-radius: var(--radius-sm);
-      padding: 10px 14px;
-      font-size: 0.86rem;
+      padding: 9px 14px;
+      font-size: 0.84rem;
       font-weight: 800;
       color: var(--terracotta);
+      margin-bottom: 14px;
+    }
+
+    .host-tip-banner {
+      background-color: var(--mustard-soft);
+      border: var(--border-thin);
+      border-radius: var(--radius-sm);
+      padding: 8px 13px;
+      font-size: 0.81rem;
+      font-weight: 700;
+      color: var(--ink);
       margin-bottom: 14px;
     }
 
@@ -407,7 +418,7 @@
       background-color: var(--bg-cream);
       border: var(--border-thin);
       border-radius: var(--radius-sm);
-      padding: 20px 18px;
+      padding: 18px;
       margin-bottom: 16px;
     }
 
@@ -421,7 +432,7 @@
     }
 
     .question-text {
-      font-size: clamp(1.12rem, 3vw, 1.36rem);
+      font-size: clamp(1.12rem, 3vw, 1.35rem);
       font-weight: 800;
       line-height: 1.35;
       margin: 0;
@@ -434,13 +445,19 @@
       margin-bottom: 20px;
     }
 
+    .option-row {
+      display: flex;
+      align-items: stretch;
+      gap: 8px;
+    }
+
     .option-btn {
+      flex: 1;
       display: flex;
       align-items: center;
       gap: 12px;
-      width: 100%;
       text-align: left;
-      padding: 14px 15px;
+      padding: 13px 14px;
       background-color: var(--surface-white);
       border: var(--border-thin);
       border-radius: var(--radius-sm);
@@ -478,6 +495,44 @@
       color: #FFFFFF;
     }
 
+    .edit-opt-btn {
+      padding: 0 12px;
+      background-color: var(--surface-tint);
+      border: var(--border-thin);
+      border-radius: var(--radius-sm);
+      box-shadow: 2px 2px 0px var(--ink);
+      font-family: var(--font-sans);
+      font-size: 0.76rem;
+      font-weight: 800;
+      color: var(--ink);
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .edit-opt-btn:hover { background-color: var(--mustard-soft); }
+
+    .inline-edit-box {
+      flex: 1;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      background-color: var(--mustard-soft);
+      border: var(--border-thin);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+    }
+    .inline-edit-box input {
+      flex: 1;
+      padding: 8px 10px;
+      border: var(--border-thin);
+      border-radius: 7px;
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      font-weight: 700;
+      background-color: var(--surface-white);
+      color: var(--ink);
+    }
+
     .quiz-nav {
       display: flex;
       align-items: center;
@@ -486,7 +541,7 @@
     }
 
     /* ============================================================
-       RESULTS PANELS (HOST & CHALLENGER)
+       RESULTS PANELS, LEADERBOARD & REVIEW
        ============================================================ */
     .utility-bar {
       display: flex;
@@ -506,9 +561,9 @@
     }
 
     .big-score {
-      font-size: clamp(2.4rem, 6vw, 3.2rem);
+      font-size: clamp(2.2rem, 6vw, 3.1rem);
       font-weight: 900;
-      line-height: 1;
+      line-height: 1.05;
       color: var(--terracotta);
       margin: 8px 0;
     }
@@ -529,22 +584,6 @@
       margin-bottom: 10px;
       color: var(--ink);
     }
-
-    .warning-box {
-      background-color: var(--terracotta-soft);
-      border: var(--border-thin);
-      border-left: 5px solid var(--terracotta);
-      border-radius: var(--radius-sm);
-      padding: 16px 18px;
-      margin-bottom: 18px;
-    }
-
-    .warning-list {
-      margin: 6px 0 0;
-      padding-left: 20px;
-      font-size: 0.91rem;
-    }
-    .warning-list li { margin-bottom: 5px; }
 
     .dim-row { margin-bottom: 13px; }
     .dim-row:last-child { margin-bottom: 0; }
@@ -569,14 +608,13 @@
       transition: width 0.45s ease;
     }
 
-    /* Challenge Share & Pass-the-Phone Box */
     .challenge-hub {
       background-color: var(--emerald-soft);
       border: var(--border);
       border-radius: var(--radius-sm);
       box-shadow: var(--shadow-sm);
       padding: 20px;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
     }
 
     .challenge-actions {
@@ -589,7 +627,6 @@
       .challenge-actions { grid-template-columns: 1fr; }
     }
 
-    /* Blind Spot Comparison Cards */
     .blindspot-card {
       background-color: var(--surface-white);
       border: var(--border-thin);
@@ -598,6 +635,7 @@
       margin-bottom: 12px;
     }
     .blindspot-card:last-child { margin-bottom: 0; }
+
     .compare-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -607,6 +645,7 @@
     @media (max-width: 560px) {
       .compare-grid { grid-template-columns: 1fr; }
     }
+
     .compare-col {
       padding: 10px 12px;
       border-radius: 8px;
@@ -620,6 +659,34 @@
       background-color: var(--emerald-soft);
       border-left: 4px solid var(--emerald);
     }
+
+    /* Leaderboard */
+    .lb-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      background-color: var(--surface-white);
+      border: var(--border-thin);
+      border-radius: 9px;
+      margin-bottom: 8px;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+    .lb-row:last-child { margin-bottom: 0; }
+
+    /* Expandable Full 20-Q Review */
+    .review-item {
+      padding: 10px 12px;
+      background-color: var(--surface-white);
+      border: var(--border-thin);
+      border-radius: 8px;
+      margin-bottom: 8px;
+      font-size: 0.85rem;
+    }
+    .review-item.hit { border-left: 5px solid var(--emerald); }
+    .review-item.miss { border-left: 5px solid var(--terracotta); }
 
     /* ============================================================
        PAYWALL & 4 PAID MODULES
@@ -689,7 +756,7 @@
     }
 
     .module-title {
-      font-size: 1.32rem;
+      font-size: 1.3rem;
       font-weight: 900;
       margin-bottom: 6px;
     }
@@ -717,10 +784,7 @@
       box-shadow: 2px 2px 0px var(--ink);
     }
 
-    /* Module 1: User Manual Builder */
-    .manual-field {
-      margin-bottom: 12px;
-    }
+    .manual-field { margin-bottom: 12px; }
     .manual-field label {
       display: block;
       font-size: 0.82rem;
@@ -728,7 +792,6 @@
       margin-bottom: 5px;
     }
 
-    /* Module 2: Scripts */
     .script-card {
       background-color: var(--bg-cream);
       border: var(--border-thin);
@@ -774,7 +837,6 @@
       font-weight: 600;
     }
 
-    /* Module 3: 15-Minute Reset Timer */
     .timer-box {
       background-color: var(--mustard-soft);
       border: var(--border-thin);
@@ -801,7 +863,6 @@
       margin-bottom: 10px;
     }
 
-    /* Module 4: Love Map Checklist */
     .check-row {
       display: flex;
       align-items: flex-start;
@@ -860,29 +921,29 @@
       <section id="viewStart" class="view active">
         <div class="center-hero">
           <span class="pill pill-mustard">THE FAMILY &amp; INNER CIRCLE CHALLENGE</span>
-          <h1 class="hero-title">Who Actually Gets the Real You Today?</h1>
+          <h1 class="hero-title">Who Actually Knows You Best — Mom, Dad, Partner, or Best Friend?</h1>
           <p class="subcopy">
-            Skip the favorite-color trivia. Answer 20 real-life questions across 4 deep relationship dimensions, then challenge your parents, partner, or best friend remotely or face-to-face to uncover your biggest blind spots.
+            Pick your real answers to 20 fun everyday-life questions (you can even customize any option!), then send your private quiz link to your family group chat—or hand them your phone right now.
           </p>
 
           <div class="chips-row">
-            <span class="chip">~4 Minutes</span>
-            <span class="chip">20 Hybrid Questions</span>
+            <span class="chip">20 Everyday Questions</span>
+            <span class="chip">Editable Options (✎)</span>
             <span class="chip">Remote Link + Pass-the-Phone</span>
           </div>
 
           <div class="setup-box">
-            <label for="hostNameInput">Your First Name (optional — shown on your challenge link):</label>
-            <input id="hostNameInput" class="text-input" type="text" maxlength="24" placeholder="e.g. Alex (defaults to Me)" />
+            <label for="hostNameInput">Your Name or Nickname (shown to your challengers):</label>
+            <input id="hostNameInput" class="text-input" type="text" maxlength="24" placeholder="e.g. Alex, Maya, Sam" />
           </div>
 
           <div class="cta-stack">
             <button id="btnStartHost" class="btn btn-primary" type="button">
-              Start 20-Question Audit →
+              Create My 20-Question Challenge →
             </button>
 
             <div class="secondary-row">
-              <button id="btnViewSavedHost" class="btn btn-sm hidden" type="button">View My Saved Results</button>
+              <button id="btnViewSavedHost" class="btn btn-sm hidden" type="button">View My Challenge Hub</button>
               <button id="btnOpenToolkitStart" class="btn btn-emerald btn-sm hidden" type="button">Open Unlocked Connection Kit →</button>
             </div>
 
@@ -893,7 +954,7 @@
 
           <div id="startUnlockDrawer" class="drawer-box hidden">
             <label for="startUnlockInput" style="display:block; font-size:0.84rem; font-weight:800;">
-              Enter your unlock code from your PDF access guide:
+              Enter your unlock code from your PDF guide:
             </label>
             <div class="input-row">
               <input id="startUnlockInput" class="text-input" type="text" placeholder="e.g. FAMILY2026" autocomplete="off" />
@@ -908,20 +969,21 @@
       <section id="viewChallengerSetup" class="view">
         <div class="center-hero">
           <span class="pill pill-terracotta">CHALLENGER MODE</span>
-          <h1 id="challengerHeadline" class="hero-title">How Well Do You Really Know Me?</h1>
+          <h1 id="challengerHeadline" class="hero-title">How Well Do You Really Know Alex?</h1>
           <p class="subcopy">
-            Answer the same 20 questions by predicting how <strong id="challengerHostLabel">your host</strong> actually answered. At the end, you will see your Understanding Score and the Top 3 Blind Spots where you guessed wrong.
+            Guess how <strong id="challengerHostLabel">Alex</strong> answered these 20 everyday-life questions. At the end, see your Score, Category Breakdown, and your Top 3 Funniest Misses!
           </p>
 
           <div class="setup-box">
             <div style="margin-bottom:14px;">
               <label for="challengerNameInput">Your Name:</label>
-              <input id="challengerNameInput" class="text-input" type="text" maxlength="24" placeholder="e.g. Mom, Jordan, Sam" />
+              <input id="challengerNameInput" class="text-input" type="text" maxlength="24" placeholder="e.g. Mom, Dad, Jordan" />
             </div>
             <div>
-              <label for="challengerRelSelect">Your Relationship:</label>
+              <label for="challengerRelSelect">Your Role:</label>
               <select id="challengerRelSelect" class="select-input">
-                <option value="Parent">Parent</option>
+                <option value="Mom">Mom</option>
+                <option value="Dad">Dad</option>
                 <option value="Partner">Partner</option>
                 <option value="Best Friend">Best Friend</option>
                 <option value="Sibling">Sibling</option>
@@ -931,10 +993,10 @@
 
           <div class="cta-stack">
             <button id="btnStartChallenger" class="btn btn-primary" type="button">
-              Begin 20-Question Challenge →
+              Start 20-Question Guess Challenge →
             </button>
             <button id="btnCancelChallenger" class="btn-link" type="button">
-              Or take the audit for yourself instead
+              Or create your own challenge instead
             </button>
           </div>
         </div>
@@ -944,14 +1006,17 @@
       <section id="viewQuiz" class="view">
         <div class="quiz-meta">
           <span id="quizCounter" style="font-size:0.85rem; font-weight:800;">Question 1 of 20</span>
-          <span id="quizPartBadge" class="pill pill-mustard">PART 1 · PREFERENCE (1–14)</span>
+          <span id="quizCatBadge" class="pill pill-mustard">FOOD &amp; DRINKS</span>
         </div>
 
         <div class="progress-track">
           <div id="quizProgressFill" class="progress-fill"></div>
         </div>
 
-        <div id="challengerPromptBar" class="challenger-prompt-bar hidden"></div>
+        <div id="challengerPromptBar" class="mode-banner hidden"></div>
+        <div id="hostTipBar" class="host-tip-banner hidden">
+          Tip: Tap <strong>Edit ✎</strong> on any option to type your exact favorite while keeping the other 3 as decoys!
+        </div>
 
         <div class="question-box">
           <div id="questionKicker" class="question-kicker"></div>
@@ -969,114 +1034,128 @@
       <!-- ==================== VIEW 4: RESULTS & CONNECTION KIT ==================== -->
       <section id="viewResults" class="view">
         <div class="utility-bar">
-          <button id="btnRetake" class="btn btn-sm" type="button">↻ Retake Audit</button>
+          <button id="btnRetake" class="btn btn-sm" type="button">↻ Edit / Retake</button>
           <button id="btnResultsHome" class="btn btn-sm" type="button">Back to Start</button>
         </div>
 
-        <!-- HOST RESULTS CONTAINER -->
+        <!-- HOST RESULTS HUB -->
         <div id="hostResultsBlock" class="hidden">
           <div class="hero-result-card">
-            <span id="hostRiskBadge" class="pill pill-terracotta">MISUNDERSTANDING RISK</span>
-            <h2 id="hostProfileTitle" class="section-title" style="margin:10px 0 6px;">The Quiet Self-Reliant</h2>
-            <p id="hostProfileSummary" class="body-p" style="color:var(--ink);"></p>
+            <span class="pill pill-emerald">CHALLENGE READY ✓</span>
+            <h2 id="hostReadyTitle" class="section-title" style="margin:10px 0 6px;">Your 20-Question Family Challenge Is Live!</h2>
+            <p class="body-p" style="color:var(--ink);">
+              Your answers (including any custom options you edited) are packed right into your shareable link. Send it to Mom, Dad, your partner, or your best friend to see who really knows you best.
+            </p>
           </div>
 
-          <!-- Sharp Counterintuitive Warning Box -->
-          <div class="warning-box">
-            <div class="panel-kicker" style="color:var(--terracotta); margin-bottom:4px;">
-              What NOT to Do (Closing the Misunderstanding Gap)
-            </div>
-            <ul id="hostWarningList" class="warning-list"></ul>
-          </div>
-
-          <!-- 4-Dimension Score Bars -->
-          <div class="panel-box">
-            <div class="panel-kicker">Your 4-Dimension Inner Circle Profile</div>
-            <div id="hostDimBars"></div>
-          </div>
-
-          <!-- Dual-Mode Challenge Hub -->
           <div class="challenge-hub">
-            <span class="pill pill-emerald" style="margin-bottom:8px;">ZERO-BACKEND CHALLENGE HUB</span>
-            <h3 class="section-title" style="font-size:1.35rem; margin-bottom:6px;">
-              Test Your Parents, Partner, or Best Friend
+            <span class="pill pill-mustard" style="margin-bottom:8px;">ZERO-BACKEND CHALLENGE HUB</span>
+            <h3 class="section-title" style="font-size:1.32rem; margin-bottom:6px;">
+              Send the Link or Pass Your Phone
             </h3>
             <p class="body-p" style="color:var(--ink);">
-              Your 20 answers are encoded right into a private shareable link—no account or server required. Send it remotely or hand them your phone right now.
+              No accounts, no sign-ups, 100% private. Every custom edit you made stays intact when they open the link.
             </p>
             <div class="challenge-actions">
               <button id="btnCopyChallengeLink" class="btn btn-emerald" type="button">
                 Copy Challenge Link
               </button>
               <button id="btnPassPhone" class="btn btn-mustard" type="button">
-                Hand Phone to a Challenger →
+                Pass-the-Phone Mode →
               </button>
             </div>
           </div>
+
+          <!-- Local Family Leaderboard -->
+          <div id="hostLeaderboardBox" class="panel-box">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px;">
+              <div class="panel-kicker" style="margin-bottom:0;">Family Leaderboard (This Device)</div>
+              <button id="btnClearLb" class="btn-link" type="button" style="font-size:0.75rem; padding:0;">Clear</button>
+            </div>
+            <div id="hostLeaderboardList"></div>
+          </div>
         </div>
 
-        <!-- CHALLENGER RESULTS CONTAINER -->
+        <!-- CHALLENGER RESULTS BLOCK -->
         <div id="challengerResultsBlock" class="hidden">
           <div class="hero-result-card">
-            <span id="challengerBadge" class="pill pill-terracotta">UNDERSTANDING SCORE</span>
-            <div id="challengerScoreNum" class="big-score">75%</div>
-            <h2 id="challengerArchetype" class="section-title" style="margin-bottom:6px;">Close — With Hidden Blind Spots</h2>
+            <span id="challengerBadge" class="pill pill-terracotta">CHALLENGER SCORE</span>
+            <div id="challengerScoreNum" class="big-score">14/20 · 70%</div>
+            <h2 id="challengerRankTitle" class="section-title" style="margin-bottom:6px;">Certified Inner Circle</h2>
             <p id="challengerSummary" class="body-p" style="color:var(--ink);"></p>
           </div>
 
           <div class="panel-box">
-            <div class="panel-kicker">4-Dimension Accuracy Breakdown</div>
-            <div id="challengerDimBars"></div>
+            <div class="panel-kicker">4-Category Accuracy Breakdown</div>
+            <div id="challengerCatBars"></div>
           </div>
 
           <div class="panel-box">
-            <div class="panel-kicker">Top 3 Biggest Blind Spots (Guessed vs. Actual)</div>
+            <div class="panel-kicker">Top 3 Biggest Misses (Guessed vs. Actual)</div>
             <div id="blindSpotsList"></div>
           </div>
 
-          <div class="cta-stack" style="margin: 18px 0 24px;">
+          <!-- Expandable Full 20-Question Answer Review -->
+          <div class="panel-box">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+              <div class="panel-kicker" style="margin-bottom:0;">Full 20-Question Answer Review</div>
+              <button id="btnToggleFullReview" class="btn btn-sm" type="button">Show All 20 Answers</button>
+            </div>
+            <div id="fullReviewList" class="hidden" style="margin-top:12px;"></div>
+          </div>
+
+          <!-- Local Family Leaderboard on Challenger Screen -->
+          <div id="chalLeaderboardBox" class="panel-box">
+            <div class="panel-kicker">Family Leaderboard (This Device)</div>
+            <div id="chalLeaderboardList"></div>
+          </div>
+
+          <div class="challenge-actions" style="margin: 18px 0 24px;">
+            <button id="btnNextFamilyMember" class="btn btn-mustard" type="button">
+              Pass Phone to Next Family Member →
+            </button>
             <button id="btnTakeOwnAudit" class="btn btn-primary" type="button">
-              Take the Audit for Yourself →
+              Create My Own Challenge →
             </button>
           </div>
         </div>
 
-        <!-- AUTO-UNLOCK BANNER (If unlocked before taking the audit) -->
+        <!-- AUTO-UNLOCK BANNER (When unlocked before creating a challenge) -->
         <div id="autoUnlockEmptyBanner" class="panel-box hidden" style="background-color:var(--emerald-soft); border-width:2.5px;">
           <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:8px;">
             <span class="pill pill-emerald">UNLOCKED ✓</span>
-            <button id="btnBannerStartAudit" class="btn btn-primary btn-sm" type="button">Take 20-Question Audit →</button>
+            <button id="btnBannerStartAudit" class="btn btn-primary btn-sm" type="button">Create 20-Question Challenge →</button>
           </div>
           <h2 class="section-title" style="margin-bottom:6px;">Your Complete Connection Kit Is Ready</h2>
           <p class="body-p" style="color:var(--ink);">
-            All 4 interactive modules below are unlocked and saved locally. Complete the 20-question audit anytime to auto-populate your Personal User Manual.
+            All 4 interactive modules below are unlocked and saved locally. Finish the 20-question challenge anytime to auto-fill your Personal User Manual.
           </p>
         </div>
 
         <!-- PAYWALL PREVIEW CARD (Shown when locked) -->
         <div id="paywallCard" class="paywall-card">
           <span class="pill pill-terracotta" style="margin-bottom:10px;">COMPLETE CONNECTION KIT</span>
-          <h2 class="section-title">Turn Blind Spots Into Real Understanding</h2>
+          <h2 class="section-title">Turn Funny Misses Into Real Family Understanding</h2>
           <p class="body-p" style="margin-top:6px;">
-            Stop hoping the people you love will magically guess what you need. Unlock all 4 interactive tools to close the gap without awkward lectures.
+            Love the laughs—now close the real-life gaps. Unlock all 4 interactive tools to share how you actually recharge, handle family pressure gracefully, and keep your inner circle updated.
           </p>
 
           <div class="paywall-grid">
             <div class="paywall-item">
               <strong>1. Personal User Manual Builder</strong>
-              Auto-populated 1-page "How to Read Me" cheat sheet ready to copy for the family chat.
+              Auto-generates a 1-page "How to Read Me" cheat sheet from your 20 answers, ready to copy into the family chat.
             </div>
             <div class="paywall-item">
               <strong>2. 16 Misunderstanding Repair Scripts</strong>
-              Soft / Warm / Clear responses for unsolicited advice, pressure, gatherings &amp; dismissal.
+              Soft / Warm / Clear copy-paste responses for unsolicited advice, holiday pressure, feeling dismissed &amp; boundaries.
             </div>
             <div class="paywall-item">
               <strong>3. 15-Minute No-Lecture Reset Timer</strong>
-              Interactive 15:00 countdown + 3 progressive prompt rounds + private local notes.
+              Working 15:00 countdown + 3 progressive conversation prompt rounds + private local notes.
             </div>
             <div class="paywall-item">
               <strong>4. Love Map Update Checklist</strong>
-              12 micro-habits filterable by Parents, Partner, or Best Friend with saved progress.
+              12 micro-habits filterable by Parents, Partner, or Best Friend with saved local progress.
             </div>
           </div>
 
@@ -1113,29 +1192,29 @@
             <div class="module-kicker">Module 01 · Auto-Populated Cheat Sheet</div>
             <h3 class="module-title">Personal User Manual Builder</h3>
             <p class="body-p" style="margin-bottom:14px;">
-              Pre-filled from your 20 answers. Tweak any line inline, then copy it straight into your family or partner group chat.
+              Pulled directly from your 20 answers (drink order, recharge style, pet peeve, and stress support need). Edit any line inline, then copy it straight into your family group chat.
             </p>
 
             <div class="manual-field">
-              <label for="manStress">My Stress Signals (How to tell I'm running on low battery):</label>
-              <textarea id="manStress" class="textarea-input"></textarea>
+              <label for="manDrink">My Go-To Drink Order &amp; Instant Mood Booster:</label>
+              <textarea id="manDrink" class="textarea-input"></textarea>
             </div>
             <div class="manual-field">
-              <label for="manAvoid">Top 3 Phrases That Backfire on Me:</label>
-              <textarea id="manAvoid" class="textarea-input"></textarea>
-            </div>
-            <div class="manual-field">
-              <label for="manHelps">What Actually Helps Me Most:</label>
-              <textarea id="manHelps" class="textarea-input"></textarea>
-            </div>
-            <div class="manual-field">
-              <label for="manRecharge">My Recharge Style:</label>
+              <label for="manRecharge">My Ideal Recharge Style:</label>
               <textarea id="manRecharge" class="textarea-input"></textarea>
+            </div>
+            <div class="manual-field">
+              <label for="manPeeve">My Biggest Everyday Pet Peeve (Please Avoid!):</label>
+              <textarea id="manPeeve" class="textarea-input"></textarea>
+            </div>
+            <div class="manual-field">
+              <label for="manStress">What Actually Helps Me When I’m Stressed:</label>
+              <textarea id="manStress" class="textarea-input"></textarea>
             </div>
 
             <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:12px;">
               <button id="btnCopyManual" class="btn btn-emerald btn-sm" type="button">Copy for Family Group Chat</button>
-              <button id="btnResetManual" class="btn btn-sm" type="button">Regenerate from Answers</button>
+              <button id="btnResetManual" class="btn btn-sm" type="button">Sync from My 20 Answers</button>
             </div>
           </div>
 
@@ -1143,13 +1222,13 @@
           <div class="module-card">
             <div class="module-kicker">Module 02 · Word-for-Word Boundaries</div>
             <h3 class="module-title">16 Misunderstanding Repair Scripts</h3>
-            <p class="body-p">Choose a category, switch between Soft / Warm / Clear tones, and copy the exact wording.</p>
+            <p class="body-p">Pick a family scenario, toggle Soft / Warm / Clear tone, and copy the exact wording.</p>
 
             <div class="tabs-row" role="tablist" aria-label="Script Categories">
               <button class="tab-btn active" data-scat="advice" type="button">Unsolicited Advice</button>
-              <button class="tab-btn" data-scat="pressure" type="button">Family Pressure</button>
-              <button class="tab-btn" data-scat="gatherings" type="button">Awkward Gatherings</button>
+              <button class="tab-btn" data-scat="pressure" type="button">Holiday &amp; Family Pressure</button>
               <button class="tab-btn" data-scat="dismissed" type="button">Feeling Dismissed</button>
+              <button class="tab-btn" data-scat="boundaries" type="button">Warm Boundaries</button>
             </div>
 
             <div id="scriptsContainer"></div>
@@ -1177,21 +1256,21 @@
 
             <div class="round-card">
               <span class="pill pill-soft" style="margin-bottom:6px;">Round 1 · Warm-Up (3 min)</span>
-              <p class="body-p" style="color:var(--ink); font-weight:600;">"What is one thing I’ve done recently that made you feel cared for or appreciated?"</p>
+              <p class="body-p" style="color:var(--ink); font-weight:600;">"Which question on the quiz surprised you the most—and what made you guess the way you did?"</p>
             </div>
             <div class="round-card">
-              <span class="pill pill-soft" style="margin-bottom:6px;">Round 2 · The Gentle Gap (7 min)</span>
-              <p class="body-p" style="color:var(--ink); font-weight:600;">"Looking at our Top 3 Blind Spots, which one surprised you most—and what did you assume I needed instead?"</p>
+              <span class="pill pill-soft" style="margin-bottom:6px;">Round 2 · The Gentle Update (7 min)</span>
+              <p class="body-p" style="color:var(--ink); font-weight:600;">"What is one way my tastes, habits, or stress needs have changed in the last couple of years?"</p>
             </div>
             <div class="round-card">
               <span class="pill pill-soft" style="margin-bottom:6px;">Round 3 · One Small Shift (5 min)</span>
-              <p class="body-p" style="color:var(--ink); font-weight:600;">"What is one tiny, specific tweak we can both try this week when one of us is stressed?"</p>
+              <p class="body-p" style="color:var(--ink); font-weight:600;">"What is one tiny, easy gesture we can both try this week to show we’re paying attention?"</p>
             </div>
 
             <label for="resetNotesInput" style="display:block; font-size:0.83rem; font-weight:800; margin-top:12px; margin-bottom:5px;">
               Personal Conversation Notes (saved locally):
             </label>
-            <textarea id="resetNotesInput" class="textarea-input" placeholder="Jot down your key takeaway or the one small shift you agreed on..."></textarea>
+            <textarea id="resetNotesInput" class="textarea-input" placeholder="Jot down your favorite takeaway or the one small shift you agreed on..."></textarea>
           </div>
 
           <!-- MODULE 4: LOVE MAP UPDATE CHECKLIST -->
@@ -1221,8 +1300,8 @@
   </main>
 
   <footer class="footer-disclaimer">
-    <strong>100% Private &amp; Local Storage:</strong> Your answers, challenge links, personal user manual, and checklist progress stay strictly on your device. Nothing is uploaded to any server.<br />
-    <em>Disclaimer: This challenge and interactive connection kit are designed for educational, self-reflection, and healthy communication purposes only. They do not constitute clinical family therapy, psychological diagnosis, or medical advice.</em>
+    <strong>100% Private &amp; Local Storage:</strong> Your answers, custom options, leaderboard, and checklist progress stay strictly on your device. Nothing is uploaded to any server.<br />
+    <em>Disclaimer: This challenge and interactive connection kit are designed for educational, entertainment, self-reflection, and healthy family communication purposes only. They do not constitute clinical family therapy, psychological diagnosis, or medical advice.</em>
   </footer>
 
   <script>
@@ -1232,114 +1311,133 @@
     const STORAGE = {
       UNLOCKED: 'wkyb_unlocked',
       HOST_NAME: 'wkyb_host_name',
-      HOST_ANSWERS: 'wkyb_host_answers',
-      MANUAL: 'wkyb_manual',
+      HOST_ANSWERS: 'wkyb_host_answers_v2',
+      CUSTOM_OPTS: 'wkyb_custom_opts_v2',
+      LEADERBOARD: 'wkyb_leaderboard_v2',
+      MANUAL: 'wkyb_manual_v2',
       RESET_NOTES: 'wkyb_reset_notes',
       HABITS: 'wkyb_habits'
     };
 
     const UNLOCK_CODE = 'FAMILY2026';
 
-    const DIMS = {
-      E: { name: 'Emotional Signal Decoding', color: '#C84B31', max: 15 },
-      B: { name: 'Hidden Boundaries & Triggers', color: '#1F2937', max: 18 },
-      S: { name: 'Unspoken Support Needs', color: '#EAB308', max: 15 },
-      V: { name: 'Core Values & Priorities', color: '#059669', max: 12 }
+    const CATS = {
+      F: { name: 'Food & Drinks', color: '#C84B31' },
+      M: { name: 'Movies, Music & Fun', color: '#EAB308' },
+      H: { name: 'Daily Habits & Quirks', color: '#1F2937' },
+      W: { name: 'Secret Wishes & Real Me', color: '#059669' }
     };
 
-    const FREQ_LABELS = [
-      'Rarely / Not me',
-      'Sometimes',
-      'Often',
-      'Almost always'
-    ];
-
     /* ============================================================
-       20 HYBRID QUESTIONS (Q1–Q14 FREQUENCY + Q15–Q20 SCENARIOS)
+       20 CONCRETE EVERYDAY-LIFE QUESTIONS (4 CATEGORIES x 5)
        ============================================================ */
     const QUESTIONS = [
-      // Emotional Signal Decoding (Q1–Q4)
-      { type: 'freq', dim: 'E', text: 'When I am deeply stressed or hurt, I tend to go unusually quiet rather than venting out loud.' },
-      { type: 'freq', dim: 'E', text: 'I often say "I’m fine" or "Don’t worry about it" even when I am actually overwhelmed.' },
-      { type: 'freq', dim: 'E', text: 'My irritability or short answers usually mean I am exhausted—not angry at the person in front of me.' },
-      { type: 'freq', dim: 'E', text: 'I need time to process my feelings privately before I can talk about what is bothering me.' },
+      // Category 1: Food & Drinks (Q1–Q5)
+      {
+        cat: 'F',
+        text: 'What is my go-to coffee or café drink order?',
+        options: ['Iced Latte / Oat Milk Latte', 'Black Coffee / Americano', 'Matcha / Milk Tea / Boba', 'Hot Chocolate / Fruit Smoothie']
+      },
+      {
+        cat: 'F',
+        text: 'It is 11:30 PM and I am craving a midnight snack. What am I reaching for?',
+        options: ['Instant noodles or leftover takeout', 'Salty chips, popcorn, or fries', 'Ice cream, cookies, or chocolate', 'Fruit, yogurt, or I just go to sleep']
+      },
+      {
+        cat: 'F',
+        text: 'Which food will I almost always pick out or refuse to eat?',
+        options: ['Cilantro, raw onions, or strong herbs', 'Mushrooms, olives, or pickles', 'Seafood or anything super spicy', 'Super sweet desserts or heavy cream']
+      },
+      {
+        cat: 'F',
+        text: 'When ordering takeout, what is my classic style?',
+        options: ['Order the exact same comfort meal every single time', 'Scroll for 30 minutes and still ask "What do you want?"', 'Try the newest, most interesting spot on the app', 'Order way too much so I have leftovers for tomorrow']
+      },
+      {
+        cat: 'F',
+        text: 'Sweet tooth or savory fan — which side am I really on?',
+        options: ['100% Savory (fries & noodles over cake any day)', '100% Sweet (always saving room for dessert)', 'Sweet + Salty combo (give me both!)', 'Spicy & sour flavors beat everything']
+      },
 
-      // Hidden Boundaries & Triggers (Q5–Q8)
-      { type: 'freq', dim: 'B', text: 'Unsolicited advice feels more like criticism than care to me, even when it comes from love.' },
-      { type: 'freq', dim: 'B', text: 'Surprise visits or last-minute changes to my schedule drain my energy fast.' },
-      { type: 'freq', dim: 'B', text: 'Being teased or corrected in front of extended family or friends stings much more than I let on.' },
-      { type: 'freq', dim: 'B', text: 'Questions about my money, career pace, or relationship timeline make me put my guard up immediately.' },
+      // Category 2: Movies, Music & Fun (Q6–Q10)
+      {
+        cat: 'M',
+        text: 'If I get total control of the TV remote, what movie genre am I picking?',
+        options: ['Feel-good comedy or comfort rom-com', 'Mind-bending thriller, mystery, or true crime', 'Sci-fi, fantasy, or big-screen action', 'Documentary, anime, or indie drama']
+      },
+      {
+        cat: 'M',
+        text: 'What music vibe is most likely playing in my headphones right now?',
+        options: ['Pop hits & upbeat throwbacks', 'Chill lo-fi, acoustic, or indie', 'Hip-hop, R&B, or workout bangers', 'Podcasts or audiobooks instead of music']
+      },
+      {
+        cat: 'M',
+        text: 'What does my ideal lazy weekend look like?',
+        options: ['Pajamas, couch, snacks, and zero plans', 'Coffee run + slow walk or bookstore browsing', 'Brunch and hanging out with close friends', 'Mini road trip or getting outdoors']
+      },
+      {
+        cat: 'M',
+        text: 'If someone gifted me an all-expenses-paid dream trip, where am I heading?',
+        options: ['A food-lover’s city tour (Tokyo, Italy, NYC)', 'A quiet beach resort with zero schedule', 'Cozy mountain cabin or scenic national parks', 'Front-row tickets to a bucket-list concert or festival']
+      },
+      {
+        cat: 'M',
+        text: 'When I am scrolling on my phone at night, what am I actually watching?',
+        options: ['Cooking, street food, or restaurant reviews', 'Cute animals, comedy skits, or memes', 'Travel vlogs, home makeovers, or shopping finds', 'Deep-dive essays, tech, or sports highlights']
+      },
 
-      // Unspoken Support Needs (Q9–Q11)
-      { type: 'freq', dim: 'S', text: 'When I share a problem, I usually want someone to just listen and validate—not jump straight into fixing it.' },
-      { type: 'freq', dim: 'S', text: 'Practical help (like handling a chore or bringing food) means more to me than long pep talks.' },
-      { type: 'freq', dim: 'S', text: 'After a heavy week, I recharge best with uninterrupted solo time rather than a big social gathering.' },
+      // Category 3: Daily Habits & Quirks (Q11–Q15)
+      {
+        cat: 'H',
+        text: 'At what phone battery percentage do I start panicking?',
+        options: ['Under 50% — I need a charger immediately', 'Around 20% — when the Low Power alert pops up', 'Under 5% — I live dangerously on the edge', 'Never — I always carry a power bank']
+      },
+      {
+        cat: 'H',
+        text: 'What is my honest morning alarm habit?',
+        options: ['Up on the very first alarm (no snooze!)', 'Hit snooze 2–3 times like clockwork', 'Set 7 alarms spaced 5 minutes apart', 'Wake up naturally before the alarm even rings']
+      },
+      {
+        cat: 'H',
+        text: 'Besides my phone and keys, what is one thing I never leave home without?',
+        options: ['Headphones / AirPods', 'Water bottle or lip balm', 'Sunglasses or a light jacket', 'Tissues, hand sanitizer, or a mini snack']
+      },
+      {
+        cat: 'H',
+        text: 'What is my biggest everyday pet peeve?',
+        options: ['People chewing loudly or watching videos without headphones', 'Being late or having plans changed at the last minute', 'Leaving wet towels, clutter, or dishes in the sink', 'Getting interrupted mid-sentence']
+      },
+      {
+        cat: 'H',
+        text: 'When I come home completely exhausted, what is the very first thing I do?',
+        options: ['Change into comfy clothes and collapse on the bed/couch', 'Take a long hot shower to wash the day off', 'Go completely quiet and scroll my phone for 30 minutes', 'Grab a snack or vent about my day out loud']
+      },
 
-      // Core Values & Priorities (Q12–Q14)
-      { type: 'freq', dim: 'V', text: 'Protecting my daily peace and autonomy matters more to me right now than hitting traditional milestones.' },
-      { type: 'freq', dim: 'V', text: 'I value direct, honest feedback over polite hinting—even if the truth is briefly uncomfortable.' },
-      { type: 'freq', dim: 'V', text: 'Financial security and predictability currently rank higher for me than spontaneous adventure.' },
-
-      // Q15–Q20: Vivid Real-Life Family & Relationship Scenarios
+      // Category 4: Secret Wishes & Real Me (Q16–Q20)
       {
-        type: 'scenario', dim: 'E', kicker: 'Scenario 1 of 6 · Emotional Signal',
-        text: 'I walk through the door after a brutal, exhausting day. What is the clearest sign I am at 10% battery?',
-        options: [
-          'I go straight to another room and avoid eye contact or small talk.',
-          'I immediately start cleaning, organizing, or nitpicking minor things.',
-          'I laugh it off and ask about everyone else so nobody asks about me.',
-          'I snap at a tiny question and then feel guilty five minutes later.'
-        ]
+        cat: 'W',
+        text: 'If I won a $10 million lottery tomorrow, what is the very first thing I’d do?',
+        options: ['Pay off family debts and buy a dream home', 'Book a first-class round-the-world trip immediately', 'Quit my job quietly and invest most of it', 'Open a cozy café, bookstore, or passion project']
       },
       {
-        type: 'scenario', dim: 'B', kicker: 'Scenario 2 of 6 · Hidden Boundary',
-        text: 'At family dinner, someone starts giving me a 10-minute lecture on how I should handle my career or finances. Inside, my reaction is:',
-        options: [
-          'Nod politely while mentally shutting the door for the rest of the evening.',
-          'Feel a sudden wave of defensiveness and want to argue back.',
-          'Change the subject fast with a joke to kill the tension.',
-          'Actually appreciate the perspective if they ask before advising.'
-        ]
+        cat: 'W',
+        text: 'What is my secret "free-life" fantasy?',
+        options: ['Living in a quiet coastal town with slow mornings', 'Having a sleek city apartment with total independence', 'Working 3 days a week from anywhere in the world', 'Owning a big house with a yard full of pets']
       },
       {
-        type: 'scenario', dim: 'B', kicker: 'Scenario 3 of 6 · Hidden Boundary',
-        text: 'Someone in my inner circle commits me to a weekend family plan without checking with me first. What bothers me most?',
-        options: [
-          'Feeling like my time and autonomy were not respected.',
-          'The dread of having to either say no or show up resentful.',
-          'Losing the quiet recovery time I was counting on.',
-          'Honestly, I don’t mind much as long as the gathering is fun.'
-        ]
+        cat: 'W',
+        text: 'When I am really stressed, what do I actually want my family to do?',
+        options: ['Just listen and say "That sounds rough" — no lectures', 'Give me quiet solo space until I’m ready to talk', 'Bring me my favorite food or help with a small chore', 'Help me brainstorm a calm, practical plan']
       },
       {
-        type: 'scenario', dim: 'S', kicker: 'Scenario 4 of 6 · Support Need',
-        text: 'I call or text someone close because I just had a major setback. What response actually helps me most?',
-        options: [
-          '"That really sucks—I’m here. Do you want to vent or be distracted?"',
-          'Helping me map out a calm, practical next step.',
-          'Giving me a hug or dropping off comfort food without big speeches.',
-          'Checking in briefly and then giving me quiet space to regroup.'
-        ]
+        cat: 'W',
+        text: 'Which skill do I secretly wish I could master?',
+        options: ['Cooking or baking like a pro chef', 'Speaking another language fluently', 'Playing a musical instrument or photography', 'Public speaking, investing, or building my own business']
       },
       {
-        type: 'scenario', dim: 'S', kicker: 'Scenario 5 of 6 · Support Need',
-        text: 'When I open up about something vulnerable and someone replies "You’re overthinking it, it’s not a big deal," what happens next?',
-        options: [
-          'I immediately stop sharing and make a mental note not to bring it up again.',
-          'I feel dismissed and push harder to make them understand.',
-          'I doubt my own feelings and apologize for bringing it up.',
-          'I brush it off—I know they just mean well.'
-        ]
-      },
-      {
-        type: 'scenario', dim: 'V', kicker: 'Scenario 6 of 6 · Core Value',
-        text: 'If I had one completely free Sunday with zero obligations, how would I genuinely want to spend it?',
-        options: [
-          'Total quiet at home—no alarms, no plans, no one needing anything.',
-          'One-on-one quality time with my favorite person doing something low-key.',
-          'Catching up on life admin so my upcoming week feels calm and in control.',
-          'Getting outside or trying a spontaneous new spot with people I love.'
-        ]
+        cat: 'W',
+        text: 'Which kind of childhood memory do I still cherish most?',
+        options: ['Family road trips, vacations, or holiday traditions', 'Simple everyday meals or late-night talks at home', 'Playing outside, sports, or silly games with friends', 'A special gift, pet, or milestone moment']
       }
     ];
 
@@ -1350,7 +1448,7 @@
       advice: [
         {
           title: '1. Pausing a Fix-It Lecture',
-          soft: 'I love that you want to help me solve this. Right now I mostly just need to vent for five minutes—can we hold off on solutions until tomorrow?',
+          soft: 'I love that you want to help me solve this! Right now I mostly just need to vent for five minutes—can we hold off on solutions until tomorrow?',
           warm: 'Thank you for caring enough to brainstorm with me. My brain is too fried for problem-solving tonight—could you just listen for a bit?',
           clear: 'I appreciate your perspective, though I’m not looking for advice on this right now. I just wanted to share what happened.'
         },
@@ -1361,10 +1459,10 @@
           clear: 'Thanks for the input. I’ve already made my decision on how I’m handling this, so let’s leave this topic here.'
         },
         {
-          title: '3. Parenting / Lifestyle Critique',
-          soft: 'Things have definitely changed a lot over the years! This routine has been working really well for us lately.',
-          warm: 'I appreciate how much you care about us. Every household has its own rhythm, and we’re sticking with this approach for now.',
-          clear: 'We’ve got this covered and we’re happy with how we’re doing it. Please trust us to handle it.'
+          title: '3. Lifestyle / Routine Critique',
+          soft: 'Things have definitely changed a lot! This routine has been working really well for me lately.',
+          warm: 'I appreciate how much you care about me. Every person has their own rhythm, and I’m sticking with this approach for now.',
+          clear: 'I’ve got this covered and I’m happy with how I’m doing it. Please trust me to handle it.'
         },
         {
           title: '4. "You Should Just..." Comments',
@@ -1381,8 +1479,8 @@
           clear: 'I’m not up for discussing my relationship or milestone timeline today. Tell me how your week has been instead.'
         },
         {
-          title: '6. Guilt-Tripping Over Visits',
-          soft: 'I miss you too! My schedule is packed this month, so let’s lock in a date next month that actually gives us real time together.',
+          title: '6. Holiday Visit Guilt-Tripping',
+          soft: 'I miss you too! My schedule is packed this month, so let’s lock in a date soon that actually gives us real time together.',
           warm: 'I love seeing you, and I want to show up rested rather than stressed. Next Sunday afternoon works great for me.',
           clear: 'I can’t make it this weekend, and I don’t want to feel guilty about needing rest. Let’s plan for next weekend.'
         },
@@ -1393,62 +1491,62 @@
           clear: 'Please check with me before adding me to plans. I’m not able to go this time.'
         },
         {
-          title: '8. Comparing You to Siblings or Peers',
+          title: '8. Being Compared to Siblings or Cousins',
           soft: 'I’m really proud of how well they’re doing! We’re just built for very different lanes.',
           warm: 'It’s awesome to celebrate them, and I’m really happy with the pace I’m building for myself too.',
           clear: 'Comparing us doesn’t feel good to me. I’m happy for them, and I’d like to be appreciated for my own path.'
         }
       ],
-      gatherings: [
-        {
-          title: '9. Being Teased in Front of Everyone',
-          soft: 'Haha, alright, I think we’ve retired that story for tonight—who’s up next?',
-          warm: 'I know you’re just joking around, though that one actually stings a little in a big group. Let’s move on.',
-          clear: 'Please don’t joke about that in front of everyone. I’m not laughing along with it.'
-        },
-        {
-          title: '10. Needing a 15-Minute Quiet Break',
-          soft: 'I’m going to step outside for a quick breather and grab some air—be right back!',
-          warm: 'I’m having a great time, my social battery just needs a 15-minute recharge. Back in a bit!',
-          clear: 'I need a short quiet break to reset. I’ll rejoin everyone in 15 minutes.'
-        },
-        {
-          title: '11. Leaving a Gathering on Time',
-          soft: 'I’ve loved catching up with everyone! I need to head out now so I’m human tomorrow morning.',
-          warm: 'Thank you so much for hosting—it was wonderful seeing you all. I’m heading out while I still have energy!',
-          clear: 'I’m heading home now as planned. Love you all—text you tomorrow!'
-        },
-        {
-          title: '12. Defusing a Heated Table Topic',
-          soft: 'We definitely see this from two totally different angles—let’s agree to disagree and pass the dessert!',
-          warm: 'I care about our dinner way more than winning this debate. Let’s park this topic for tonight.',
-          clear: 'I’m not going to argue about this at dinner. Let’s change the subject.'
-        }
-      ],
       dismissed: [
         {
-          title: '13. "You’re Overthinking It"',
+          title: '9. "You’re Overthinking It"',
           soft: 'It might look small from the outside, though it’s been weighing on me a lot this week.',
           warm: 'I know you’re trying to reassure me, and I still need a minute to feel heard before I shake it off.',
           clear: 'When you say I’m overthinking, it feels like my concern is being brushed aside. I just need you to hear me out.'
         },
         {
-          title: '14. "At Least You Have..."',
+          title: '10. "At Least You Have..."',
           soft: 'I’m definitely grateful for the good parts—I’m just feeling the heavy part today too.',
           warm: 'I know you’re trying to help me see the bright side, and right now it helps more to just acknowledge that this part is tough.',
           clear: 'Gratitude doesn’t erase stress. I’m allowed to feel frustrated about this without minimizing it.'
         },
         {
-          title: '15. Asking for a Clean Re-Do',
+          title: '11. Asking for a Clean Re-Do',
           soft: 'Hey, I felt a little unheard in our chat earlier. Could we take five minutes to revisit it?',
           warm: 'I care about us staying close, and I walked away feeling a bit misunderstood earlier. Can I share what I actually meant?',
           clear: 'Earlier I felt dismissed when I brought up [X]. I’d like a quick 5-minute reset where we listen without interrupting.'
         },
         {
-          title: '16. Naming Your Quiet Shutdown',
+          title: '12. Explaining Your Quiet Recharge',
           soft: 'If I seemed distant earlier, I wasn’t mad—I was just running on fumes and needed quiet.',
           warm: 'I pulled back earlier because I felt overwhelmed, not because I don’t care. I’m ready to talk now.',
           clear: 'I go quiet when I’m overloaded. It isn’t a silent treatment—I just need 30 minutes before I can talk clearly.'
+        }
+      ],
+      boundaries: [
+        {
+          title: '13. Being Teased in Front of Everyone',
+          soft: 'Haha, alright, I think we’ve retired that story for tonight—who’s up next?',
+          warm: 'I know you’re just joking around, though that one actually stings a little in a big group. Let’s move on.',
+          clear: 'Please don’t joke about that in front of everyone. I’m not laughing along with it.'
+        },
+        {
+          title: '14. Taking a 15-Minute Breather',
+          soft: 'I’m going to step outside for a quick breather and grab some air—be right back!',
+          warm: 'I’m having a great time, my social battery just needs a 15-minute recharge. Back in a bit!',
+          clear: 'I need a short quiet break to reset. I’ll rejoin everyone in 15 minutes.'
+        },
+        {
+          title: '15. Leaving a Gathering on Time',
+          soft: 'I’ve loved catching up with everyone! I need to head out now so I’m human tomorrow morning.',
+          warm: 'Thank you so much for hosting—it was wonderful seeing you all. I’m heading out while I still have energy!',
+          clear: 'I’m heading home now as planned. Love you all—text you tomorrow!'
+        },
+        {
+          title: '16. Defusing a Heated Table Topic',
+          soft: 'We definitely see this from two totally different angles—let’s agree to disagree and pass the dessert!',
+          warm: 'I care about our dinner way more than winning this debate. Let’s park this topic for tonight.',
+          clear: 'I’m not going to argue about this at dinner. Let’s change the subject.'
         }
       ]
     };
@@ -1458,14 +1556,14 @@
        ============================================================ */
     const HABITS = [
       { id: 'h1', group: 'Parents', text: 'Share one honest update about what is energizing you right now—not just a "busy/fine" summary.' },
-      { id: 'h2', group: 'Parents', text: 'Ask a parent one question about their own week before jumping into logistics.' },
+      { id: 'h2', group: 'Parents', text: 'Ask a parent one question about their own week or favorite show before jumping into logistics.' },
       { id: 'h3', group: 'Parents', text: 'Tell a parent upfront: "I just want to vent for 3 minutes, no advice needed!" before sharing a frustration.' },
-      { id: 'h4', group: 'Parents', text: 'Send a quick photo or voice note of a small everyday moment so they feel included on your terms.' },
+      { id: 'h4', group: 'Parents', text: 'Send a quick photo of your coffee, meal, or walk so they feel included in your everyday life.' },
       { id: 'h5', group: 'Partner', text: 'Do a 2-minute "Battery Check" at dinner: share your energy % and what you need tonight (talk, space, or fun).' },
-      { id: 'h6', group: 'Partner', text: 'Ask your partner: "What is one stressor on your mind this week that I haven’t asked about yet?"' },
-      { id: 'h7', group: 'Partner', text: 'Name one specific thing they did this week that made your life easier.' },
+      { id: 'h6', group: 'Partner', text: 'Surprise your partner with their exact go-to drink or midnight snack this week.' },
+      { id: 'h7', group: 'Partner', text: 'Name one specific thing they did this week that made your day easier.' },
       { id: 'h8', group: 'Partner', text: 'Agree on a zero-guilt code phrase for needing 20 minutes of quiet solo decompression.' },
-      { id: 'h9', group: 'Best Friend', text: 'Send a "no-pressure reply" voice note sharing a real update instead of waiting for the perfect 2-hour call.' },
+      { id: 'h9', group: 'Best Friend', text: 'Send a "no-pressure reply" voice note sharing a real update instead of waiting for a 2-hour call.' },
       { id: 'h10', group: 'Best Friend', text: 'Ask a close friend: "Do you want comfort, distraction, or brainstorming right now?"' },
       { id: 'h11', group: 'Best Friend', text: 'Be honest once this week when your social battery is low instead of canceling last minute.' },
       { id: 'h12', group: 'Best Friend', text: 'Tell a friend one thing you admire about how they’ve grown in the last year.' }
@@ -1477,9 +1575,14 @@
     let mode = 'host'; // 'host' | 'challenger'
     let hostName = 'Me';
     let hostAnswers = new Array(QUESTIONS.length).fill(null);
+    let customOptions = {}; // key: "qIdx_optIdx" -> "Custom Text"
+    let editingOptIdx = null;
+
     let challengerName = 'Challenger';
-    let challengerRel = 'Parent';
+    let challengerRel = 'Mom';
     let challengerAnswers = new Array(QUESTIONS.length).fill(null);
+    let leaderboard = [];
+
     let currentQ = 0;
     let isUnlocked = false;
     let openedViaAutoUnlock = false;
@@ -1487,18 +1590,36 @@
 
     // Paid modules state
     let activeScriptCat = 'advice';
-    let scriptTones = {}; // key: cat_idx -> 'soft'|'warm'|'clear'
+    let scriptTones = {};
     let activeHabitFilter = 'All';
     let habitChecks = {};
-    let timerSeconds = 900; // 15:00
+    let timerSeconds = 900;
     let timerInterval = null;
 
     /* ============================================================
-       BASE64 CHALLENGE ENCODE / DECODE (ZERO-BACKEND)
+       HELPER: GET OPTION TEXT (PRESET OR CUSTOM EDITED)
        ============================================================ */
-    function encodeChallenge(name, ansArr) {
-      const compact = `${name}|${ansArr.join('')}`;
-      const bytes = new TextEncoder().encode(compact);
+    function getOptText(qIdx, optIdx) {
+      const key = `${qIdx}_${optIdx}`;
+      if (customOptions[key] && customOptions[key].trim()) {
+        return customOptions[key].trim();
+      }
+      return QUESTIONS[qIdx].options[optIdx];
+    }
+
+    /* ============================================================
+       UTF-8 SAFE BASE64 CHALLENGE ENCODE / DECODE
+       ============================================================ */
+    function encodeChallenge(name, ansArr, customMap) {
+      const payload = { n: name, a: ansArr.join('') };
+      const cleaned = {};
+      Object.keys(customMap).forEach(k => {
+        if (customMap[k] && customMap[k].trim()) cleaned[k] = customMap[k].trim();
+      });
+      if (Object.keys(cleaned).length > 0) payload.c = cleaned;
+
+      const jsonStr = JSON.stringify(payload);
+      const bytes = new TextEncoder().encode(jsonStr);
       let bin = '';
       bytes.forEach(b => { bin += String.fromCharCode(b); });
       return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
@@ -1511,13 +1632,16 @@
         const bin = atob(b64);
         const bytes = new Uint8Array(bin.length);
         for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-        const decoded = new TextDecoder().decode(bytes);
-        const sep = decoded.lastIndexOf('|');
-        if (sep === -1) return null;
-        const name = decoded.slice(0, sep) || 'Me';
-        const digits = decoded.slice(sep + 1);
-        if (digits.length !== QUESTIONS.length || !/^[0-3]+$/.test(digits)) return null;
-        return { name, answers: digits.split('').map(Number) };
+        const jsonStr = new TextDecoder().decode(bytes);
+        const obj = JSON.parse(jsonStr);
+        if (!obj || typeof obj.a !== 'string' || obj.a.length !== QUESTIONS.length || !/^[0-3]+$/.test(obj.a)) {
+          return null;
+        }
+        return {
+          name: obj.n || 'Me',
+          answers: obj.a.split('').map(Number),
+          custom: (obj.c && typeof obj.c === 'object') ? obj.c : {}
+        };
       } catch (e) {
         return null;
       }
@@ -1571,8 +1695,12 @@
           const parsed = JSON.parse(savedAns);
           if (Array.isArray(parsed) && parsed.length === QUESTIONS.length) hostAnswers = parsed;
         }
+        const savedCustom = localStorage.getItem(STORAGE.CUSTOM_OPTS);
+        if (savedCustom) customOptions = JSON.parse(savedCustom) || {};
+        const savedLb = localStorage.getItem(STORAGE.LEADERBOARD);
+        if (savedLb) leaderboard = JSON.parse(savedLb) || [];
         const savedHabits = localStorage.getItem(STORAGE.HABITS);
-        if (savedHabits) habitChecks = JSON.parse(savedHabits);
+        if (savedHabits) habitChecks = JSON.parse(savedHabits) || {};
       } catch (e) {}
 
       const params = new URLSearchParams(window.location.search);
@@ -1590,6 +1718,7 @@
           mode = 'challenger';
           hostName = parsed.name;
           hostAnswers = parsed.answers;
+          customOptions = parsed.custom;
         }
       }
     }
@@ -1628,52 +1757,110 @@
     }
 
     /* ============================================================
-       QUIZ ENGINE (SHARED FOR HOST & CHALLENGER)
+       QUIZ ENGINE (HOST WITH EDITABLE OPTIONS + CHALLENGER)
        ============================================================ */
     function renderQuestion() {
       const q = QUESTIONS[currentQ];
       const activeArr = mode === 'host' ? hostAnswers : challengerAnswers;
+      const catInfo = CATS[q.cat];
 
       document.getElementById('quizCounter').textContent = `Question ${currentQ + 1} of ${QUESTIONS.length}`;
       document.getElementById('quizProgressFill').style.width = `${((currentQ + 1) / QUESTIONS.length) * 100}%`;
 
-      const partBadge = document.getElementById('quizPartBadge');
-      const kicker = document.getElementById('questionKicker');
+      const catBadge = document.getElementById('quizCatBadge');
+      catBadge.textContent = catInfo.name.toUpperCase();
+
       const chalBar = document.getElementById('challengerPromptBar');
+      const hostTip = document.getElementById('hostTipBar');
 
       if (mode === 'challenger') {
         chalBar.classList.remove('hidden');
-        chalBar.textContent = `How would ${hostName} answer this?`;
+        chalBar.textContent = `Guessing for ${hostName}: Which one did ${hostName} pick?`;
+        hostTip.classList.add('hidden');
       } else {
         chalBar.classList.add('hidden');
+        hostTip.classList.remove('hidden');
       }
 
-      if (q.type === 'freq') {
-        partBadge.textContent = 'PART 1 · PREFERENCE (1–14)';
-        partBadge.className = 'pill pill-mustard';
-        kicker.textContent = DIMS[q.dim].name;
-      } else {
-        partBadge.textContent = 'PART 2 · REAL-LIFE SCENARIO (15–20)';
-        partBadge.className = 'pill pill-terracotta';
-        kicker.textContent = q.kicker;
-      }
-
+      document.getElementById('questionKicker').textContent = `Category · ${catInfo.name}`;
       document.getElementById('questionText').textContent = q.text;
 
       const container = document.getElementById('optionsContainer');
       container.innerHTML = '';
+      const tags = ['A', 'B', 'C', 'D'];
 
-      const opts = q.type === 'freq' ? FREQ_LABELS : q.options;
-      const tags = q.type === 'freq' ? ['0', '1', '2', '3'] : ['A', 'B', 'C', 'D'];
-
-      opts.forEach((label, idx) => {
+      q.options.forEach((_, idx) => {
+        const optText = getOptText(currentQ, idx);
         const selected = activeArr[currentQ] === idx;
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'option-btn' + (selected ? ' selected' : '');
-        btn.innerHTML = `<span class="option-tag">${tags[idx]}</span><span style="flex:1;">${label}</span>`;
-        btn.addEventListener('click', () => handleAnswer(idx, btn));
-        container.appendChild(btn);
+        const row = document.createElement('div');
+        row.className = 'option-row';
+
+        if (mode === 'host' && editingOptIdx === idx) {
+          // Inline Edit Mode for this option
+          const editBox = document.createElement('div');
+          editBox.className = 'inline-edit-box';
+
+          const inp = document.createElement('input');
+          inp.type = 'text';
+          inp.maxLength = 70;
+          inp.value = optText;
+
+          const saveBtn = document.createElement('button');
+          saveBtn.type = 'button';
+          saveBtn.className = 'btn btn-emerald btn-sm';
+          saveBtn.textContent = 'Save';
+
+          const commitEdit = () => {
+            const val = inp.value.trim();
+            const key = `${currentQ}_${idx}`;
+            if (val && val !== q.options[idx]) {
+              customOptions[key] = val;
+            } else {
+              delete customOptions[key];
+            }
+            try { localStorage.setItem(STORAGE.CUSTOM_OPTS, JSON.stringify(customOptions)); } catch (e) {}
+            editingOptIdx = null;
+            renderQuestion();
+          };
+
+          saveBtn.addEventListener('click', commitEdit);
+          inp.addEventListener('keydown', e => {
+            if (e.key === 'Enter') commitEdit();
+            if (e.key === 'Escape') { editingOptIdx = null; renderQuestion(); }
+          });
+
+          editBox.appendChild(inp);
+          editBox.appendChild(saveBtn);
+          row.appendChild(editBox);
+          container.appendChild(row);
+          setTimeout(() => inp.focus(), 20);
+        } else {
+          // Normal Option Button
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'option-btn' + (selected ? ' selected' : '');
+          btn.innerHTML = `<span class="option-tag">${tags[idx]}</span><span style="flex:1;"></span>`;
+          btn.querySelector('span:last-child').textContent = optText;
+          btn.addEventListener('click', () => handleAnswer(idx, btn));
+          row.appendChild(btn);
+
+          // Host-only "Edit ✎" button
+          if (mode === 'host') {
+            const editBtn = document.createElement('button');
+            editBtn.type = 'button';
+            editBtn.className = 'edit-opt-btn';
+            editBtn.textContent = 'Edit ✎';
+            editBtn.title = 'Customize this option text';
+            editBtn.addEventListener('click', (e) => {
+              e.stopPropagation();
+              editingOptIdx = idx;
+              renderQuestion();
+            });
+            row.appendChild(editBtn);
+          }
+
+          container.appendChild(row);
+        }
       });
 
       document.getElementById('btnPrevQ').style.visibility = currentQ === 0 ? 'hidden' : 'visible';
@@ -1681,6 +1868,8 @@
 
     function handleAnswer(idx, btn) {
       if (autoAdvanceTimer) clearTimeout(autoAdvanceTimer);
+      editingOptIdx = null;
+
       if (mode === 'host') {
         hostAnswers[currentQ] = idx;
         try { localStorage.setItem(STORAGE.HOST_ANSWERS, JSON.stringify(hostAnswers)); } catch (e) {}
@@ -1704,22 +1893,33 @@
     }
 
     /* ============================================================
-       HOST RESULTS & CROSS-DIMENSIONAL DIAGNOSIS
+       LEADERBOARD RENDERING
        ============================================================ */
-    function computeHostDimPct() {
-      const sums = { E: 0, B: 0, S: 0, V: 0 };
-      QUESTIONS.forEach((q, i) => {
-        const val = hostAnswers[i] ?? 0;
-        // For scenarios (0-3), invert index 3 ("don't mind") slightly for boundary/signal intensity
-        sums[q.dim] += q.type === 'freq' ? val : (3 - val);
+    function renderLeaderboard(containerId) {
+      const box = document.getElementById(containerId);
+      box.innerHTML = '';
+      if (!leaderboard || leaderboard.length === 0) {
+        box.innerHTML = '<p class="body-p" style="font-size:0.86rem;">No challengers yet on this device. Use <strong>Pass-the-Phone Mode</strong> to see Mom vs. Dad scores here!</p>';
+        return;
+      }
+      const sorted = [...leaderboard].sort((a, b) => b.score - a.score);
+      sorted.forEach((entry, i) => {
+        const row = document.createElement('div');
+        row.className = 'lb-row';
+        const medal = i === 0 ? '🏆' : i === 1 ? '🥈' : i === 2 ? '🥉' : `#${i + 1}`;
+        row.innerHTML = `
+          <div><span>${medal}</span> <span class="lb-name"></span> <span class="pill pill-soft" style="font-size:0.65rem; padding:2px 7px; margin-left:4px;"></span></div>
+          <div style="color:var(--terracotta); font-weight:900;">${entry.matches}/20 (${entry.score}%)</div>
+        `;
+        row.querySelector('.lb-name').textContent = entry.name;
+        row.querySelector('.pill').textContent = entry.rel;
+        box.appendChild(row);
       });
-      const pct = {};
-      Object.keys(DIMS).forEach(k => {
-        pct[k] = Math.min(100, Math.round((sums[k] / DIMS[k].max) * 100));
-      });
-      return pct;
     }
 
+    /* ============================================================
+       HOST RESULTS HUB
+       ============================================================ */
     function renderHostResults(scrollToToolkit) {
       const hostBlock = document.getElementById('hostResultsBlock');
       const chalBlock = document.getElementById('challengerResultsBlock');
@@ -1733,75 +1933,9 @@
       } else {
         emptyBanner.classList.add('hidden');
         hostBlock.classList.remove('hidden');
-
-        const pct = computeHostDimPct();
-        const sorted = Object.keys(pct).sort((a, b) => pct[b] - pct[a]);
-        const top1 = sorted[0];
-        const top2 = sorted[1];
-
-        const profiles = {
-          E: {
-            title: 'The Quiet Signal-Hider',
-            badge: 'HIGH MISUNDERSTANDING RISK · EMOTIONAL SIGNALS',
-            summary: `Because your ${DIMS[top1].name} (${pct[top1]}%) and ${DIMS[top2].name} (${pct[top2]}%) scores lead your profile, the people closest to you often mistake your quietness for being "fine"—until your battery hits zero.`,
-            traps: [
-              'Do NOT assume your family or partner can read "I’m fine" as a request for space or comfort.',
-              'Do NOT wait until you are already resentful to share a simple 1-sentence battery update.'
-            ]
-          },
-          B: {
-            title: 'The Polite Boundary Guard',
-            badge: 'HIGH MISUNDERSTANDING RISK · HIDDEN BOUNDARIES',
-            summary: `Your ${DIMS[top1].name} (${pct[top1]}%) and ${DIMS[top2].name} (${pct[top2]}%) combination means unsolicited advice and surprise plans drain you fast—even when you stay polite on the surface.`,
-            traps: [
-              'Do NOT nod along to unsolicited advice while silently shutting the door on the relationship.',
-              'Do NOT say yes to last-minute family plans just to avoid a 10-second awkward moment.'
-            ]
-          },
-          S: {
-            title: 'The Unspoken Support Seeker',
-            badge: 'HIGH MISUNDERSTANDING RISK · SUPPORT MISMATCH',
-            summary: `With ${DIMS[top1].name} (${pct[top1]}%) and ${DIMS[top2].name} (${pct[top2]}%) leading, your inner circle often tries to love you with pep talks or fixes when what you actually crave is quiet presence or practical relief.`,
-            traps: [
-              'Do NOT vent without telling the listener upfront whether you want comfort, space, or solutions.',
-              'Do NOT test whether people love you by hoping they guess your exact recharge style.'
-            ]
-          },
-          V: {
-            title: 'The Autonomy-First Realist',
-            badge: 'HIGH MISUNDERSTANDING RISK · VALUE SHIFT',
-            summary: `Your ${DIMS[top1].name} (${pct[top1]}%) and ${DIMS[top2].name} (${pct[top2]}%) scores show your priorities have evolved—meaning family members may still be relating to the version of you from five years ago.`,
-            traps: [
-              'Do NOT expect family to automatically update their mental map of your priorities without hearing it from you.',
-              'Do NOT turn a routine value difference into a full courtroom debate at dinner.'
-            ]
-          }
-        };
-
-        const p = profiles[top1];
-        document.getElementById('hostRiskBadge').textContent = p.badge;
-        document.getElementById('hostProfileTitle').textContent = `${hostName === 'Me' ? 'Your Profile' : hostName + '’s Profile'}: ${p.title}`;
-        document.getElementById('hostProfileSummary').textContent = p.summary;
-
-        const warnUl = document.getElementById('hostWarningList');
-        warnUl.innerHTML = '';
-        p.traps.forEach(t => {
-          const li = document.createElement('li');
-          li.textContent = t;
-          warnUl.appendChild(li);
-        });
-
-        const bars = document.getElementById('hostDimBars');
-        bars.innerHTML = '';
-        ['E', 'B', 'S', 'V'].forEach(k => {
-          const row = document.createElement('div');
-          row.className = 'dim-row';
-          row.innerHTML = `
-            <div class="dim-meta"><span>${DIMS[k].name}</span><span>${pct[k]}%</span></div>
-            <div class="dim-track"><div class="dim-fill" style="width:${pct[k]}%; background-color:${DIMS[k].color};"></div></div>
-          `;
-          bars.appendChild(row);
-        });
+        document.getElementById('hostReadyTitle').textContent =
+          `${hostName === 'Me' ? 'Your' : hostName + '’s'} 20-Question Family Challenge Is Live!`;
+        renderLeaderboard('hostLeaderboardList');
       }
 
       updateToolkitVisibility();
@@ -1815,101 +1949,136 @@
     }
 
     /* ============================================================
-       CHALLENGER RESULTS & TOP 3 BLIND SPOTS
+       CHALLENGER RESULTS, TOP 3 MISSES & FULL 20-Q REVIEW
        ============================================================ */
-    function getOptionLabel(qIdx, ansIdx) {
-      const q = QUESTIONS[qIdx];
-      return q.type === 'freq' ? FREQ_LABELS[ansIdx] : q.options[ansIdx];
-    }
-
     function renderChallengerResults() {
       document.getElementById('hostResultsBlock').classList.add('hidden');
       document.getElementById('autoUnlockEmptyBanner').classList.add('hidden');
       document.getElementById('challengerResultsBlock').classList.remove('hidden');
 
       let totalMatches = 0;
-      const dimHits = { E: 0, B: 0, S: 0, V: 0 };
-      const dimTotals = { E: 0, B: 0, S: 0, V: 0 };
+      const catHits = { F: 0, M: 0, H: 0, W: 0 };
+      const catTotals = { F: 0, M: 0, H: 0, W: 0 };
       const misses = [];
 
       QUESTIONS.forEach((q, i) => {
-        dimTotals[q.dim]++;
+        catTotals[q.cat]++;
         const h = hostAnswers[i];
         const c = challengerAnswers[i];
         if (h === c) {
           totalMatches++;
-          dimHits[q.dim]++;
+          catHits[q.cat]++;
         } else {
-          // Prioritize scenario misses and larger frequency gaps for Top 3 Blind Spots
-          const gap = q.type === 'scenario' ? 4 : Math.abs(h - c);
-          misses.push({ idx: i, gap, q, hostAns: h, chalAns: c });
+          misses.push({ idx: i, q, hostAns: h, chalAns: c });
         }
       });
 
       const score = Math.round((totalMatches / QUESTIONS.length) * 100);
-      let archTitle = 'Inner Circle Mind Reader';
-      let archDesc = `${challengerName} (${challengerRel}) nailed ${totalMatches} of 20 questions! You have an unusually up-to-date map of ${hostName}’s real-life boundaries and stress signals.`;
 
-      if (score < 45) {
-        archTitle = 'Running on an Outdated Map';
-        archDesc = `${challengerName} (${challengerRel}) matched ${totalMatches} of 20. You clearly care, but you’re likely guessing based on an older version of ${hostName}—check the Top 3 Blind Spots below!`;
-      } else if (score < 70) {
-        archTitle = 'Warm Heart, Hidden Blind Spots';
-        archDesc = `${challengerName} (${challengerRel}) matched ${totalMatches} of 20. You get the big picture, but a few key stress signals and boundaries are slipping past you.`;
+      // Save to local leaderboard
+      leaderboard.push({
+        name: challengerName,
+        rel: challengerRel,
+        matches: totalMatches,
+        score: score
+      });
+      if (leaderboard.length > 15) leaderboard = leaderboard.slice(-15);
+      try { localStorage.setItem(STORAGE.LEADERBOARD, JSON.stringify(leaderboard)); } catch (e) {}
+
+      // Fun Rank Badge
+      let rankTitle = 'Certified Mind Reader 🏆';
+      let rankDesc = `${challengerName} (${challengerRel}) nailed ${totalMatches} out of 20! You practically live inside ${hostName}’s head.`;
+
+      if (score < 40) {
+        rankTitle = 'Running on Old Intel 😅';
+        rankDesc = `${challengerName} (${challengerRel}) got ${totalMatches} out of 20. Time for a coffee catch-up—check out the Top 3 funniest misses below!`;
+      } else if (score < 65) {
+        rankTitle = 'Warm Heart, Funny Blind Spots';
+        rankDesc = `${challengerName} (${challengerRel}) got ${totalMatches} out of 20. You know the big picture, but a few everyday habits caught you off guard!`;
       } else if (score < 85) {
-        archTitle = 'Trusted Confidant (With a Few Surprises)';
-        archDesc = `${challengerName} (${challengerRel}) matched ${totalMatches} of 20. Strong intuition overall—just a handful of subtle blind spots left to align on.`;
+        rankTitle = 'Official Inner Circle VIP';
+        rankDesc = `${challengerName} (${challengerRel}) got ${totalMatches} out of 20! Solid intuition—just a handful of surprises left to learn.`;
       }
 
       document.getElementById('challengerBadge').textContent = `${challengerName.toUpperCase()} (${challengerRel.toUpperCase()})`;
-      document.getElementById('challengerScoreNum').textContent = `${score}%`;
-      document.getElementById('challengerArchetype').textContent = archTitle;
-      document.getElementById('challengerSummary').textContent = archDesc;
+      document.getElementById('challengerScoreNum').textContent = `${totalMatches}/20 · ${score}%`;
+      document.getElementById('challengerRankTitle').textContent = rankTitle;
+      document.getElementById('challengerSummary').textContent = rankDesc;
 
-      const bars = document.getElementById('challengerDimBars');
+      // 4-Category Bars
+      const bars = document.getElementById('challengerCatBars');
       bars.innerHTML = '';
-      ['E', 'B', 'S', 'V'].forEach(k => {
-        const p = Math.round((dimHits[k] / dimTotals[k]) * 100);
+      ['F', 'M', 'H', 'W'].forEach(k => {
+        const p = Math.round((catHits[k] / catTotals[k]) * 100);
         const row = document.createElement('div');
         row.className = 'dim-row';
         row.innerHTML = `
-          <div class="dim-meta"><span>${DIMS[k].name}</span><span>${p}% (${dimHits[k]}/${dimTotals[k]})</span></div>
-          <div class="dim-track"><div class="dim-fill" style="width:${p}%; background-color:${DIMS[k].color};"></div></div>
+          <div class="dim-meta"><span>${CATS[k].name}</span><span>${catHits[k]}/${catTotals[k]} (${p}%)</span></div>
+          <div class="dim-track"><div class="dim-fill" style="width:${p}%; background-color:${CATS[k].color};"></div></div>
         `;
         bars.appendChild(row);
       });
 
+      // Top 3 Biggest Misses
       const blindBox = document.getElementById('blindSpotsList');
       blindBox.innerHTML = '';
-      misses.sort((a, b) => b.gap - a.gap);
       const top3 = misses.slice(0, 3);
-
       if (top3.length === 0) {
-        blindBox.innerHTML = '<p class="body-p">Zero blind spots—a rare 100% match!</p>';
+        blindBox.innerHTML = '<p class="body-p">Zero misses — an unbeatable 20/20 perfection score!</p>';
       } else {
         top3.forEach((m, n) => {
           const card = document.createElement('div');
           card.className = 'blindspot-card';
           card.innerHTML = `
             <div style="font-size:0.74rem; font-weight:900; color:var(--terracotta); text-transform:uppercase;">
-              Blind Spot #${n + 1} · ${DIMS[m.q.dim].name}
+              Miss #${n + 1} · ${CATS[m.q.cat].name}
             </div>
-            <div style="font-weight:800; font-size:0.92rem; margin-top:4px;">${m.q.text}</div>
+            <div style="font-weight:800; font-size:0.92rem; margin-top:4px;"></div>
             <div class="compare-grid">
               <div class="compare-col col-guess">
-                <strong style="display:block; margin-bottom:2px;">${challengerName} Guessed:</strong>
-                ${getOptionLabel(m.idx, m.chalAns)}
+                <strong style="display:block; margin-bottom:2px;"></strong>
+                <span class="g-txt"></span>
               </div>
               <div class="compare-col col-actual">
-                <strong style="display:block; margin-bottom:2px;">${hostName} Actually Answered:</strong>
-                ${getOptionLabel(m.idx, m.hostAns)}
+                <strong style="display:block; margin-bottom:2px;"></strong>
+                <span class="a-txt"></span>
               </div>
             </div>
           `;
+          card.querySelector('div:nth-child(2)').textContent = m.q.text;
+          card.querySelector('.col-guess strong').textContent = `${challengerName} Guessed:`;
+          card.querySelector('.g-txt').textContent = getOptText(m.idx, m.chalAns);
+          card.querySelector('.col-actual strong').textContent = `${hostName} Actually Picked:`;
+          card.querySelector('.a-txt').textContent = getOptText(m.idx, m.hostAns);
           blindBox.appendChild(card);
         });
       }
 
+      // Full 20-Question Review
+      const reviewBox = document.getElementById('fullReviewList');
+      reviewBox.innerHTML = '';
+      reviewBox.classList.add('hidden');
+      document.getElementById('btnToggleFullReview').textContent = 'Show All 20 Answers';
+
+      QUESTIONS.forEach((q, i) => {
+        const isHit = hostAnswers[i] === challengerAnswers[i];
+        const item = document.createElement('div');
+        item.className = 'review-item ' + (isHit ? 'hit' : 'miss');
+        item.innerHTML = `
+          <div style="font-weight:800; margin-bottom:3px;">Q${i + 1}. <span class="rq"></span></div>
+          <div style="color:var(--ink-muted);">
+            <strong>${isHit ? '✓ Matched:' : '✗ Missed:'}</strong>
+            <span class="ra"></span>
+          </div>
+        `;
+        item.querySelector('.rq').textContent = q.text;
+        item.querySelector('.ra').textContent = isHit
+          ? getOptText(i, hostAnswers[i])
+          : `Guessed "${getOptText(i, challengerAnswers[i])}" — Actual: "${getOptText(i, hostAnswers[i])}"`;
+        reviewBox.appendChild(item);
+      });
+
+      renderLeaderboard('chalLeaderboardList');
       updateToolkitVisibility();
       refreshHeaderAndStart();
     }
@@ -1960,20 +2129,22 @@
       }
     }
 
-    // MODULE 1: Personal User Manual Builder
+    // MODULE 1: Personal User Manual Builder (Auto-filled from Q1, Q8, Q14, Q18)
     function buildDefaultManual() {
-      const completed = isHostComplete();
-      const stress = completed && hostAnswers[14] !== null
-        ? `When I hit 10% battery, my clearest sign is: "${QUESTIONS[14].options[hostAnswers[14]]}"`
-        : 'When I am running on low battery, I tend to go quieter than usual or get short—it means I am exhausted, not mad at you.';
-      const avoid = '1. "You’re overthinking it / It’s not a big deal."\n2. "You should just..." (unsolicited quick fixes).\n3. Teasing or correcting me in front of a group.';
-      const helps = completed && hostAnswers[17] !== null
-        ? `What helps me most after a setback: ${QUESTIONS[17].options[hostAnswers[17]]}`
-        : 'Listening for 5 minutes without jumping straight into fixing mode, plus small practical gestures.';
-      const recharge = completed && hostAnswers[19] !== null
-        ? `My ideal recharge style: ${QUESTIONS[19].options[hostAnswers[19]]}`
-        : 'Uninterrupted quiet time at home or low-key 1-on-1 time with zero pressure.';
-      return { stress, avoid, helps, recharge };
+      const done = isHostComplete();
+      const drink = done
+        ? `Go-to drink: ${getOptText(0, hostAnswers[0])}. Midnight snack favorite: ${getOptText(1, hostAnswers[1])}.`
+        : 'Iced Latte or Matcha—instant mood booster on a busy week.';
+      const recharge = done
+        ? `Ideal lazy weekend: ${getOptText(7, hostAnswers[7])}. After an exhausting day: ${getOptText(14, hostAnswers[14])}.`
+        : 'Quiet time at home with zero obligations, or a low-key coffee run.';
+      const peeve = done
+        ? `Biggest everyday pet peeve: ${getOptText(13, hostAnswers[13])}.`
+        : 'Last-minute schedule changes or getting interrupted mid-sentence.';
+      const stress = done
+        ? `What actually helps when I’m stressed: ${getOptText(17, hostAnswers[17])}.`
+        : 'Listening for 5 minutes without lectures, or dropping off comfort food.';
+      return { drink, recharge, peeve, stress };
     }
 
     function populateUserManual(forceReset) {
@@ -1985,19 +2156,19 @@
         } catch (e) {}
       }
       if (!data) data = buildDefaultManual();
-      document.getElementById('manStress').value = data.stress;
-      document.getElementById('manAvoid').value = data.avoid;
-      document.getElementById('manHelps').value = data.helps;
+      document.getElementById('manDrink').value = data.drink;
       document.getElementById('manRecharge').value = data.recharge;
+      document.getElementById('manPeeve').value = data.peeve;
+      document.getElementById('manStress').value = data.stress;
       if (forceReset) saveUserManual();
     }
 
     function saveUserManual() {
       const data = {
-        stress: document.getElementById('manStress').value,
-        avoid: document.getElementById('manAvoid').value,
-        helps: document.getElementById('manHelps').value,
-        recharge: document.getElementById('manRecharge').value
+        drink: document.getElementById('manDrink').value,
+        recharge: document.getElementById('manRecharge').value,
+        peeve: document.getElementById('manPeeve').value,
+        stress: document.getElementById('manStress').value
       };
       try { localStorage.setItem(STORAGE.MANUAL, JSON.stringify(data)); } catch (e) {}
     }
@@ -2122,6 +2293,15 @@
     /* ============================================================
        INITIALIZATION & EVENT WIRING
        ============================================================ */
+    function openPassPhoneSetup() {
+      mode = 'challenger';
+      challengerAnswers = new Array(QUESTIONS.length).fill(null);
+      document.getElementById('challengerHeadline').textContent = `How Well Do You Really Know ${hostName}?`;
+      document.getElementById('challengerHostLabel').textContent = hostName;
+      document.getElementById('challengerNameInput').value = '';
+      showView('viewChallengerSetup');
+    }
+
     function init() {
       loadState();
       refreshHeaderAndStart();
@@ -2132,6 +2312,7 @@
 
       const goHome = () => {
         mode = 'host';
+        editingOptIdx = null;
         refreshHeaderAndStart();
         showView('viewStart');
       };
@@ -2141,9 +2322,10 @@
       document.getElementById('btnResultsHome').addEventListener('click', goHome);
       document.getElementById('btnCancelChallenger').addEventListener('click', goHome);
 
-      // Start Host Audit
+      // Start Host Challenge
       document.getElementById('btnStartHost').addEventListener('click', () => {
         mode = 'host';
+        editingOptIdx = null;
         hostName = (hostInput.value || '').trim() || 'Me';
         try { localStorage.setItem(STORAGE.HOST_NAME, hostName); } catch (e) {}
         currentQ = 0;
@@ -2165,50 +2347,62 @@
 
       document.getElementById('btnBannerStartAudit').addEventListener('click', () => {
         mode = 'host';
+        editingOptIdx = null;
         currentQ = 0;
         renderQuestion();
         showView('viewQuiz');
       });
 
       document.getElementById('btnRetake').addEventListener('click', () => {
+        editingOptIdx = null;
         if (mode === 'host') {
-          hostAnswers = new Array(QUESTIONS.length).fill(null);
-          try { localStorage.setItem(STORAGE.HOST_ANSWERS, JSON.stringify(hostAnswers)); } catch (e) {}
+          currentQ = 0;
         } else {
           challengerAnswers = new Array(QUESTIONS.length).fill(null);
+          currentQ = 0;
         }
-        currentQ = 0;
         renderQuestion();
         showView('viewQuiz');
       });
 
       document.getElementById('btnTakeOwnAudit').addEventListener('click', () => {
         mode = 'host';
+        editingOptIdx = null;
         hostAnswers = new Array(QUESTIONS.length).fill(null);
-        currentQ = 0;
-        renderQuestion();
-        showView('viewQuiz');
+        customOptions = {};
+        try {
+          localStorage.setItem(STORAGE.HOST_ANSWERS, JSON.stringify(hostAnswers));
+          localStorage.setItem(STORAGE.CUSTOM_OPTS, JSON.stringify(customOptions));
+        } catch (e) {}
+        showView('viewStart');
       });
 
       document.getElementById('btnPrevQ').addEventListener('click', () => {
+        editingOptIdx = null;
         if (currentQ > 0) { currentQ--; renderQuestion(); }
       });
 
-      // Dual-Mode Challenge Hub Buttons
+      // Dual-Mode Challenge Hub
       document.getElementById('btnCopyChallengeLink').addEventListener('click', (e) => {
-        const token = encodeChallenge(hostName, hostAnswers);
+        const token = encodeChallenge(hostName, hostAnswers, customOptions);
         const base = window.location.origin + window.location.pathname;
         const shareUrl = `${base}?challenge=${token}`;
         copyText(shareUrl, e.currentTarget, 'Challenge Link Copied ✓');
       });
 
-      document.getElementById('btnPassPhone').addEventListener('click', () => {
-        mode = 'challenger';
-        challengerAnswers = new Array(QUESTIONS.length).fill(null);
-        document.getElementById('challengerHeadline').textContent = `How Well Do You Really Know ${hostName}?`;
-        document.getElementById('challengerHostLabel').textContent = hostName;
-        document.getElementById('challengerNameInput').value = '';
-        showView('viewChallengerSetup');
+      document.getElementById('btnPassPhone').addEventListener('click', openPassPhoneSetup);
+      document.getElementById('btnNextFamilyMember').addEventListener('click', openPassPhoneSetup);
+
+      document.getElementById('btnClearLb').addEventListener('click', () => {
+        leaderboard = [];
+        try { localStorage.setItem(STORAGE.LEADERBOARD, '[]'); } catch (e) {}
+        renderLeaderboard('hostLeaderboardList');
+      });
+
+      document.getElementById('btnToggleFullReview').addEventListener('click', (e) => {
+        const list = document.getElementById('fullReviewList');
+        const hidden = list.classList.toggle('hidden');
+        e.currentTarget.textContent = hidden ? 'Show All 20 Answers' : 'Hide All 20 Answers';
       });
 
       document.getElementById('btnStartChallenger').addEventListener('click', () => {
@@ -2242,15 +2436,15 @@
       });
 
       // Module 1: Manual Builder
-      ['manStress', 'manAvoid', 'manHelps', 'manRecharge'].forEach(id => {
+      ['manDrink', 'manRecharge', 'manPeeve', 'manStress'].forEach(id => {
         document.getElementById(id).addEventListener('input', saveUserManual);
       });
       document.getElementById('btnCopyManual').addEventListener('click', (e) => {
-        const txt = `HOW TO READ ${(hostName || 'ME').toUpperCase()} — QUICK CHEAT SHEET\n\n` +
-          `• My Stress Signals:\n${document.getElementById('manStress').value}\n\n` +
-          `• Top 3 Phrases That Backfire:\n${document.getElementById('manAvoid').value}\n\n` +
-          `• What Actually Helps Me:\n${document.getElementById('manHelps').value}\n\n` +
-          `• My Recharge Style:\n${document.getElementById('manRecharge').value}`;
+        const txt = `HOW TO READ ${(hostName || 'ME').toUpperCase()} — FAMILY CHEAT SHEET\n\n` +
+          `• Go-To Drink & Mood Booster:\n${document.getElementById('manDrink').value}\n\n` +
+          `• Ideal Recharge Style:\n${document.getElementById('manRecharge').value}\n\n` +
+          `• Biggest Everyday Pet Peeve:\n${document.getElementById('manPeeve').value}\n\n` +
+          `• What Actually Helps When I’m Stressed:\n${document.getElementById('manStress').value}`;
         copyText(txt, e.currentTarget, 'Copied for Group Chat ✓');
       });
       document.getElementById('btnResetManual').addEventListener('click', () => populateUserManual(true));
